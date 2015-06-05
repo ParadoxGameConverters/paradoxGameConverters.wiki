@@ -24,54 +24,54 @@ Conversion Details
 
 General Conversion Topics
 -------------------------
-[Religion Conversion]
-[Culture Conversion]
-[Most of world default option]
-[Changing States]
+[Religion Conversion]  
+[Culture Conversion]  
+[Most of world default option]  
+[Changing States]  
 
 Country Conversion Topics
 -------------------------
-[Country History Conversion]
-[Technology](EU4ToVic2/Technology)
-[Literacy]
-[National Values]
-[Reforms]
-[Slavery Allowed/Disallowed]
-[Upper house]
-[Generating nations]
-[Diplomacy]
-[Tech School]
-[Westernization]
-[Ruling Party]
-[Government]
-[Country Mappings]
-[Colonial Nations]
+[Country History Conversion]  
+[Technology](EU4ToVic2/Technology)  
+[Literacy]  
+[National Values]  
+[Reforms]  
+[Slavery Allowed/Disallowed]  
+[Upper house]  
+[Generating nations]  
+[Diplomacy]  
+[Tech School]  
+[Westernization]  
+[Ruling Party]  
+[Government]  
+[Country Mappings]  
+[Colonial Nations]  
 
 Province Conversion Topics
 --------------------------
-[Factory Conversion]
-[Railroads]
-[Keep custom province names]
-[Shipyards]
-[Colonies, Expeditions, and (V2) Protectorates]
-[Resettable Provinces]
+[Factory Conversion]  
+[Railroads]  
+[Keep custom province names]  
+[Shipyards]  
+[Colonies, Expeditions, and (Vic2) Protectorates]  
+[Resettable Provinces]  
 
 Pop Conversion Topics
 ---------------------
-[Pop totals]
-[Pop Sizes]
-[Pop Compositions]
-[Minor Populations]
+[Pop totals]  
+[Pop Sizes]  
+[Pop Compositions]  
+[Minor Populations]  
 
 Decisions/Events Topics
 ---------------
-[National Formation]
-[Country-specific Events]
+[National Formation]  
+[Country-specific Events]  
 
 Mods
 -------
-[EU4 Mods]
-[Vic2 Mods]
+[EU4 Mods]  
+[Vic2 Mods]  
 
 
-[Home]
+[Home]  
