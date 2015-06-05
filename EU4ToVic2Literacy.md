@@ -44,5 +44,5 @@ Any country not in the Western, Eastern, Ottoman, or High American tech groups w
 
 
 ##Links
-[[EU4 To V2]]  
+[[EU4 To V2|EU4ToVic2]]  
 [[Home]]  
