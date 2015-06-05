@@ -33,7 +33,7 @@ Country Conversion Topics
 -------------------------
 [[Country History Conversion]]  
 [[Technology|EU4ToVic2Technology]]  
-[[Literacy]]  
+[[Literacy|EU4ToVic2Literacy]]  
 [[National Values]]  
 [[Reforms]]  
 [[Slavery Allowed/Disallowed]]  
