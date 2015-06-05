@@ -32,7 +32,7 @@ General Conversion Topics
 Country Conversion Topics
 -------------------------
 [[Country History Conversion]]  
-[[Technology]]  
+[[Technology|EU4ToVic2Technology]]  
 [[Literacy]]  
 [[National Values]]  
 [[Reforms]]  
