@@ -33,8 +33,8 @@ Country Conversion Topics
 -------------------------
 [Country History Conversion]  
 [Technology](EU4ToVic2\Technology)  
-[Literacy]  
-[National Values]  
+[Literacy](EU4ToVic2\Literacy)  
+[National Values](EU4ToVic2\NV)  
 [Reforms]  
 [Slavery Allowed/Disallowed]  
 [Upper house]  
@@ -53,8 +53,8 @@ Province Conversion Topics
 [Railroads]  
 [Keep custom province names]  
 [Shipyards]  
-[Colonies, Expeditions, and (Vic2) Protectorates]  
-[Resettable Provinces]  
+[Colonies, Expeditions, and (Vic2) Protectorates](EU4ToVic2\Colonies)  
+[Resettable Provinces](EU4ToVic2\Resettable)  
 
 Pop Conversion Topics
 ---------------------
@@ -71,7 +71,7 @@ Decisions/Events Topics
 Mods
 -------
 [EU4 Mods]  
-[Vic2 Mods]  
+[Vic2 Mods](EU4ToVic2\Vic2Mods)  
 
 
-[Home]  
+[Home]()  
