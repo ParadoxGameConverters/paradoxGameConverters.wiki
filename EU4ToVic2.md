@@ -24,54 +24,54 @@ Conversion Details
 
 General Conversion Topics
 -------------------------
-[[Religion Conversion]]  
-[[Culture Conversion]]  
-[[Most of world default option]]  
-[[Changing States]]  
+[[Religion Conversion|EU4ToVic2Religion]]  
+[[Culture Conversion|EU4ToVic2Culture]]  
+[[Most of world default option|EU4ToVic2DefaultWorld]]  
+[[Changing States|EU4ToVic2ChangeStates]]  
 
 Country Conversion Topics
 -------------------------
-[[Country History Conversion]]  
+[[Country History Conversion|EU4ToVic2CountryHistory]]  
 [[Technology|EU4ToVic2Technology]]  
 [[Literacy|EU4ToVic2Literacy]]  
-[[National Values]]  
-[[Reforms]]  
-[[Slavery Allowed/Disallowed]]  
-[[Upper house]]  
-[[Generating nations]]  
-[[Diplomacy]]  
-[[Tech School]]  
-[[Westernization]]  
-[[Ruling Party]]  
-[[Government]]  
-[[Country Mappings]]  
-[[Colonial Nations]]  
+[[National Values|EU4ToVic2NVs]]  
+[[Reforms|EU4ToVic2Reforms]]  
+[[Slavery Allowed/Disallowed|EU4ToVic2Slavery]]  
+[[Upper house|EU4ToVic2UH]]  
+[[Generating nations|EU4ToVic2GeneratingNations]]  
+[[Diplomacy|EU4ToVic2Diplomacy]]  
+[[Tech School|EU4ToVic2TechSchool]]  
+[[Westernization|EU4ToVic2Westernization]]  
+[[Ruling Party|EU4ToVic2Ruling Party]]  
+[[Government|EU4ToVic2Government]]  
+[[Country Mappings|EU4ToVic2CountryMappings]]  
+[[Colonial Nations|EU4ToVic2ColonialNations]]  
 
 Province Conversion Topics
 --------------------------
-[[Factory Conversion]]  
-[[Railroads]]  
-[[Keep custom province names]]  
-[[Shipyards]]  
-[[Colonies, Expeditions, and (V2) Protectorates]]  
-[[Resettable Provinces]]  
+[[Factory Conversion|EU4ToVic2Factories]]  
+[[Railroads|EU4ToVic2Railroads]]  
+[[Keep custom province names|EU4ToVic2CustomProvincenames]]  
+[[Shipyards|EU4ToVic2Shipyards]]  
+[[Colonies, Expeditions, and (V2) Protectorates|EU4ToVic2Colonies]]  
+[[Resettable Provinces|EU4ToVic2ResetProvinces]]  
 
 Pop Conversion Topics
 ---------------------
-[[Pop totals]]  
-[[Pop Sizes]]  
-[[Pop Compositions]]  
-[[Minor Populations]]  
+[[Pop totals|EU4ToVic2PopTotals]]  
+[[Pop Sizes|EU4ToVic2PopSizes]]  
+[[Pop Compositions|EU4ToVic2PopCompositions]]  
+[[Minor Populations|EU4ToVic2MinorPops]]  
 
 Decisions/Events Topics
 ---------------
-[[National Formation]]  
-[[Country-specific Events]]  
+[[National Formation|EU4ToVic2FormableNations]]  
+[[Country-specific Events|EU4ToVic2CountryEvents]]  
 
 Mods
 -------
-[[EU4 Mods]]  
-[[Vic2 Mods]]  
+[[EU4 Mods|EU4ToVic2EU4Mods]]  
+[[Vic2 Mods|EU4ToVic2Vic2Mods]]  
 
 
 [[Home]]  
