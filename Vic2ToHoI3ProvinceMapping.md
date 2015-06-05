@@ -5,5 +5,5 @@ http://forum.paradoxplaza.com/forum/showthread.php?582798-V2-to-HoI3-Converter-M
 
 
 ##Links
-[[Hoi3 To Vic2|Hoi3ToVic2]]
+[[Vic2 To Hoi3|Vic2ToHoi3]]  
 [[Home]]
