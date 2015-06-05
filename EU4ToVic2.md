@@ -74,4 +74,4 @@ Mods
 [Vic2 Mods](EU4ToVic2\Vic2Mods)  
 
 
-[Home]()  
+[Home](/)  
