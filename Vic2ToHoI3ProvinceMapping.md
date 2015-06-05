@@ -2,3 +2,8 @@ The following links are two guides for how to map provinces. Note that they desc
 
 http://forum.paradoxplaza.com/forum/showthread.php?582798-V2-to-HoI3-Converter-Mod!&p=13378126&viewfull=1#post13378126
 http://forum.paradoxplaza.com/forum/showthread.php?582798-V2-to-HoI3-Converter-Mod!&p=13420097&viewfull=1#post13420097
+
+
+##Links
+[[Hoi3 To Vic2|Hoi3ToVic2]]
+[[Home]]
