@@ -34,7 +34,7 @@ Country Conversion Topics
 [[Laws|Vic2ToHoI3Laws]]  
 [[National Unity|Vic2ToHoI3NationalUnity]]  
 [[Neutrality|Vic2ToHoI3Neutrality]]  
-[[Threat|Vic2ToHoI3Threat]]  
+[[Threat|Vic2 To HoI3: Threat]]  
 [[Flags|Vic2ToHoI3Flags]]  
 [[Tech AI|Vic2ToHoI3TechAI]]  
 [[Manpower pool|Vic2ToHoI3ManpowerPool]]  
