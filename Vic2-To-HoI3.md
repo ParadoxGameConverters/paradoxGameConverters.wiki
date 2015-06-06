@@ -20,37 +20,37 @@ Conversion Details
 
 General Conversion Topics
 -------------------------
-[[Province Mapping|Vic2ToHoI3ProvinceMapping]]  
-[[Victory Conditions|Vic2ToHoI3VictoryConditions]]  
-[[Events|Vic2ToHoI3Events]]  
-[[Factions|Vic2ToHoI3Factions]]  
+[[Province Mapping|Vic2 To HoI3: ProvinceMapping]]  
+[[Victory Conditions|Vic2 To HoI3: VictoryConditions]]  
+[[Events|Vic2 To HoI3: Events]]  
+[[Factions|Vic2 To HoI3: Factions]]  
 
 
 Country Conversion Topics
 -------------------------
-[[Leaders and Politicians|Vic2ToHoI3LeadersAndPoliticians]]  
-[[Governments|Vic2ToHoI3Governments]]  
-[[Theaters|Vic2ToHoI3Theaters]]  
-[[Laws|Vic2ToHoI3Laws]]  
-[[National Unity|Vic2ToHoI3NationalUnity]]  
-[[Neutrality|Vic2ToHoI3Neutrality]]  
+[[Leaders and Politicians|Vic2 To HoI3: LeadersAndPoliticians]]  
+[[Governments|Vic2 To HoI3: Governments]]  
+[[Theaters|Vic2 To HoI3: Theaters]]  
+[[Laws|Vic2 To HoI3: Laws]]  
+[[National Unity|Vic2 To HoI3: NationalUnity]]  
+[[Neutrality|Vic2 To HoI3: Neutrality]]  
 [[Threat|Vic2 To HoI3: Threat]]  
-[[Flags|Vic2ToHoI3Flags]]  
-[[Tech AI|Vic2ToHoI3TechAI]]  
-[[Manpower pool|Vic2ToHoI3ManpowerPool]]  
-[[Political Parties|Vic2ToHoI3Parties]]  
+[[Flags|Vic2 To HoI3: Flags]]  
+[[Tech AI|Vic2 To HoI3: TechAI]]  
+[[Manpower pool|Vic2 To HoI3: ManpowerPool]]  
+[[Political Parties|Vic2 To HoI3: Parties]]  
 
 Province Conversion Topics
 --------------------------
-[[Manpower|Vic2ToHoI3Manpower]]  
-[[Leadership|Vic2ToHoI3Leadership]]  
-[[IC|Vic2ToHoI3IC]]  
-[[Infrastructure|Vic2ToHoI3Infrastructure]]  
-[[Victory Points|Vic2ToHoI3VP]]  
+[[Manpower|Vic2 To HoI3: Manpower]]  
+[[Leadership|Vic2 To HoI3: Leadership]]  
+[[IC|Vic2 To HoI3: IC]]  
+[[Infrastructure|Vic2 To HoI3: Infrastructure]]  
+[[Victory Points|Vic2 To HoI3: VP]]  
 
 Military Conversion Topics
 --------------------------
-[[Ships|Vic2ToHoI3Ships]]  
+[[Ships|Vic2 To HoI3: Ships]]  
 
 
 Mods
