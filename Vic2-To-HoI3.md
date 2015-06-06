@@ -21,23 +21,23 @@ Conversion Details
 General Conversion Topics
 -------------------------
 [[Province Mapping|Vic2 To HoI3: Province Mapping]]  
-[[Victory Conditions|Vic2 To HoI3: VictoryConditions]]  
+[[Victory Conditions|Vic2 To HoI3: Victory Conditions]]  
 [[Events|Vic2 To HoI3: Events]]  
 [[Factions|Vic2 To HoI3: Factions]]  
 
 
 Country Conversion Topics
 -------------------------
-[[Leaders and Politicians|Vic2 To HoI3: LeadersAndPoliticians]]  
+[[Leaders and Politicians|Vic2 To HoI3: Leaders And Politicians]]  
 [[Governments|Vic2 To HoI3: Governments]]  
 [[Theaters|Vic2 To HoI3: Theaters]]  
 [[Laws|Vic2 To HoI3: Laws]]  
-[[National Unity|Vic2 To HoI3: NationalUnity]]  
+[[National Unity|Vic2 To HoI3: National Unity]]  
 [[Neutrality|Vic2 To HoI3: Neutrality]]  
 [[Threat|Vic2 To HoI3: Threat]]  
 [[Flags|Vic2 To HoI3: Flags]]  
 [[Tech AI|Vic2 To HoI3: TechAI]]  
-[[Manpower pool|Vic2 To HoI3: ManpowerPool]]  
+[[Manpower pool|Vic2 To HoI3: Manpower Pool]]  
 [[Political Parties|Vic2 To HoI3: Parties]]  
 
 Province Conversion Topics
