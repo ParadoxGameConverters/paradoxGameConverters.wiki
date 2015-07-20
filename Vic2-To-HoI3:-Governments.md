@@ -25,7 +25,7 @@ Democracy|See Below|
 Democracy Conversion
 --------------------
 Democracy can convert to Social Conservative, Market Liberal, Social Democrat, Social Liberal, or Left-Wing Radical. They are converted using this chart.
-![Democracy conversion chart](<a href="http://s1327.photobucket.com/user/idhrendur/media/Converter%20Stuff/chart_zpsw3pyba5y.png.html" target="_blank"><img src="http://i1327.photobucket.com/albums/u670/idhrendur/Converter%20Stuff/chart_zpsw3pyba5y.png" border="0" alt=" photo chart_zpsw3pyba5y.png"/></a>)
+![Democracy conversion chart](http://s1327.photobucket.com/user/idhrendur/media/Converter%20Stuff/chart_zpsw3pyba5y.png.html)
 A position is determined by moving in the direction of the arrows for the amount of the upper house controlled by that Vic2 ideology (so a half-liberal upper house would move 0.5 to the left). Once the position is determined, the nearest HoI3 ideology is found, and the matching democratic government is selected.
 If the Vic2 primary culture is Spanish and the government is Social Conservative, Spanish Social Conservative is used instead.
 
