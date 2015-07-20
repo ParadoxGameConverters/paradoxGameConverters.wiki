@@ -62,6 +62,7 @@ https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.
 https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-4#post-13409522  
 https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-4#post-13411304  
 https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-5#post-13411415  
+https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-24#post-19252013  
 
 ##Links
 [[Vic2 To HoI3|Vic2ToHoI3]]  
