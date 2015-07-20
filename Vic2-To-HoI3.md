@@ -16,7 +16,7 @@ A:  Go to the Visual Studio Redistributable page: http://www.microsoft.com/en-us
 Conversion Details
 ==================
 
-[Last linked post](https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-22#post-19088831)
+[Last linked post](https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-30#post-19644790)
 
 General Conversion Topics
 -------------------------
