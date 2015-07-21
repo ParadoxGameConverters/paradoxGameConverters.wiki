@@ -26,7 +26,6 @@ General Conversion Topics
 -------------------------
 [[Religion Conversion|EU4 To Vic2: Religion]]  
 [[Culture Conversion|EU4 To Vic2: Culture]]  
-[[Most of world default option|EU4 To Vic2: DefaultWorld]]  
 [[Changing States|EU4 To Vic2: ChangeStates]]  
 
 Country Conversion Topics
