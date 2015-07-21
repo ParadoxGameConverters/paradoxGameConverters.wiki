@@ -72,5 +72,8 @@ Mods
 [[EU4 Mods|EU4 To Vic2: EU4 Mods]]  
 [[Vic2 Mods|EU4 To Vic2: Vic2 Mods]]  
 
+##Last Post Reviewed (for keeping this up to date)
+http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=17385908&viewfull=1#post17385908
+
 
 [[Home]]  
