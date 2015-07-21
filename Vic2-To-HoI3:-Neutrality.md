@@ -8,5 +8,5 @@ http://forum.paradoxplaza.com/forum/showthread.php?582798-V2-to-HoI3-Converter-M
 https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-24#post-19252090  
 
 ##Links
-[[Vic2 To HoI3|Vic2ToHoI3]]  
+[[Vic2 To Hoi3|Vic2 To Hoi3]]  
 [[Home]]
