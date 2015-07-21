@@ -54,9 +54,7 @@ Province Conversion Topics
 [[Keep custom province names|EU4 To Vic2: Custom Province Names]]  
 [[Shipyards|EU4 To Vic2: Shipyards]]  
 [[Colonies, Expeditions, and (V2) Protectorates|EU4 To Vic2: Colonies]]  
-[[Colonies, Expeditions, and (V2) Protectorates|EU4ToVic2Colonies]]  
 [[Resettable Provinces|EU4 To Vic2: Reset Provinces]]  
-[[Resettable Provinces|EU4ToVic2ResetProvinces]]  
 
 Pop Conversion Topics
 ---------------------
@@ -74,7 +72,6 @@ Mods
 -------
 [[EU4 Mods|EU4 To Vic2: EU4 Mods]]  
 [[Vic2 Mods|EU4 To Vic2: Vic2 Mods]]  
-[[Vic2 Mods|EU4ToVic2Vic2Mods]]  
 
 
 [[Home]]  
