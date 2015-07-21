@@ -19,3 +19,7 @@ New RGO types
 Tech changes
 Invention changes
 Pp changes
+
+##Links
+[[Vic2 To Hoi3|Vic2 To Hoi3]]  
+[[Home]]
