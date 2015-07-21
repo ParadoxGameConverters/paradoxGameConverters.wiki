@@ -24,53 +24,59 @@ Conversion Details
 
 General Conversion Topics
 -------------------------
-[[Religion Conversion|EU4ToVic2Religion]]  
-[[Culture Conversion|EU4ToVic2Culture]]  
-[[Most of world default option|EU4ToVic2DefaultWorld]]  
-[[Changing States|EU4ToVic2ChangeStates]]  
+[[Religion Conversion|EU4 To Vic2: Religion]]  
+[[Culture Conversion|EU4 To Vic2: Culture]]  
+[[Most of world default option|EU4 To Vic2: DefaultWorld]]  
+[[Changing States|EU4 To Vic2: ChangeStates]]  
 
 Country Conversion Topics
 -------------------------
-[[Country History Conversion|EU4ToVic2CountryHistory]]  
+[[Country History Conversion|EU4 To Vic2: Country History]]  
+[[Technology|EU4 To Vic2: Technology]]  
 [[Technology|EU4ToVic2Technology]]  
+[[Literacy|EU4 To Vic2: Literacy]]  
 [[Literacy|EU4ToVic2Literacy]]  
+[[National Values|EU4 To Vic2: National Values]]  
 [[National Values|EU4ToVic2NVs]]  
-[[Reforms|EU4ToVic2Reforms]]  
-[[Slavery Allowed/Disallowed|EU4ToVic2Slavery]]  
-[[Upper house|EU4ToVic2UH]]  
-[[Generating nations|EU4ToVic2GeneratingNations]]  
-[[Diplomacy|EU4ToVic2Diplomacy]]  
-[[Tech School|EU4ToVic2TechSchool]]  
-[[Westernization|EU4ToVic2Westernization]]  
-[[Ruling Party|EU4ToVic2Ruling Party]]  
-[[Government|EU4ToVic2Government]]  
-[[Country Mappings|EU4ToVic2CountryMappings]]  
-[[Colonial Nations|EU4ToVic2ColonialNations]]  
+[[Reforms|EU4 To Vic2: Reforms]]  
+[[Slavery Allowed/Disallowed|EU4 To Vic2: Slavery]]  
+[[Upper house|EU4 To Vic2: Upper House]]  
+[[Generating nations|EU4 To Vic2: Generating Nations]]  
+[[Diplomacy|EU4 To Vic2: Diplomacy]]  
+[[Tech School|EU4 To Vic2: Tech School]]  
+[[Westernization|EU4 To Vic2: Westernization]]  
+[[Ruling Party|EU4 To Vic2: Ruling Party]]  
+[[Government|EU4 To Vic2: Government]]  
+[[Country Mappings|EU4 To Vic2: Country Mappings]]  
+[[Colonial Nations|EU4 To Vic2: Colonial Nations]]  
 
 Province Conversion Topics
 --------------------------
-[[Factory Conversion|EU4ToVic2Factories]]  
-[[Railroads|EU4ToVic2Railroads]]  
-[[Keep custom province names|EU4ToVic2CustomProvincenames]]  
-[[Shipyards|EU4ToVic2Shipyards]]  
+[[Factory Conversion|EU4 To Vic2: Factories]]  
+[[Railroads|EU4 To Vic2: Railroads]]  
+[[Keep custom province names|EU4 To Vic2: Custom Province Names]]  
+[[Shipyards|EU4 To Vic2: Shipyards]]  
+[[Colonies, Expeditions, and (V2) Protectorates|EU4 To Vic2: Colonies]]  
 [[Colonies, Expeditions, and (V2) Protectorates|EU4ToVic2Colonies]]  
+[[Resettable Provinces|EU4 To Vic2: Reset Provinces]]  
 [[Resettable Provinces|EU4ToVic2ResetProvinces]]  
 
 Pop Conversion Topics
 ---------------------
-[[Pop totals|EU4ToVic2PopTotals]]  
-[[Pop Sizes|EU4ToVic2PopSizes]]  
-[[Pop Compositions|EU4ToVic2PopCompositions]]  
-[[Minor Populations|EU4ToVic2MinorPops]]  
+[[Pop totals|EU4 To Vic2: Pop Totals]]  
+[[Pop Sizes|EU4 To Vic2: Pop Sizes]]  
+[[Pop Compositions|EU4 To Vic2: Pop Compositions]]  
+[[Minor Populations|EU4 To Vic2: Minor Pops]]  
 
 Decisions/Events Topics
 ---------------
-[[National Formation|EU4ToVic2FormableNations]]  
-[[Country-specific Events|EU4ToVic2CountryEvents]]  
+[[National Formation|EU4 To Vic2: Formable Nations]]  
+[[Country-specific Events|EU4 To Vic2: Country Events]]  
 
 Mods
 -------
-[[EU4 Mods|EU4ToVic2EU4Mods]]  
+[[EU4 Mods|EU4 To Vic2: EU4 Mods]]  
+[[Vic2 Mods|EU4 To Vic2: Vic2 Mods]]  
 [[Vic2 Mods|EU4ToVic2Vic2Mods]]  
 
 
