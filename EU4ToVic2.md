@@ -33,11 +33,8 @@ Country Conversion Topics
 -------------------------
 [[Country History Conversion|EU4 To Vic2: Country History]]  
 [[Technology|EU4 To Vic2: Technology]]  
-[[Technology|EU4ToVic2Technology]]  
 [[Literacy|EU4 To Vic2: Literacy]]  
-[[Literacy|EU4ToVic2Literacy]]  
 [[National Values|EU4 To Vic2: National Values]]  
-[[National Values|EU4ToVic2NVs]]  
 [[Reforms|EU4 To Vic2: Reforms]]  
 [[Slavery Allowed/Disallowed|EU4 To Vic2: Slavery]]  
 [[Upper house|EU4 To Vic2: Upper House]]  
