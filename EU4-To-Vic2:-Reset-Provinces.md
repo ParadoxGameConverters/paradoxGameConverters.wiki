@@ -13,7 +13,7 @@ Everything in Africa that's colonizable in EU4, but starts in V2 as uncolonized 
 
 
 ##Previous Discussion
-[1](http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=16471068&viewfull=1#post16471068) [2](http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=16471681&viewfull=1#post16471681) [3](http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=16899146&viewfull=1#post16899146)
+[1](http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=16471068&viewfull=1#post16471068) [2](http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=16471681&viewfull=1#post16471681) [3](http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=16899146&viewfull=1#post16899146) [4](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-77#post-18222217)
 
 
 ##Links
