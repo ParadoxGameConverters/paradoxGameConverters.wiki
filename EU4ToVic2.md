@@ -77,7 +77,7 @@ Mods
 [[Vic2 Mods|EU4 To Vic2: Vic2 Mods]]  
 
 ##Last Post Reviewed (for keeping this up to date)
-https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-80#post-18340819
+https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-85#post-18430007
 
 
 [[Home]]  
