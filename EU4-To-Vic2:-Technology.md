@@ -67,7 +67,7 @@ Industry: Military + Admin + Diplomacy
 |Clean Coal|1.0|
 
 ##Previous Discussions
-[1](http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=16830022&viewfull=1#post16830022) [2](http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=17090399&viewfull=1#post17090399) [3](http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=17109627&viewfull=1#post17109627)
+[1](http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=16830022&viewfull=1#post16830022) [2](http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=17090399&viewfull=1#post17090399) [3](http://forum.paradoxplaza.com/forum/showthread.php?707362-The-EU4-to-V2-Converter-Project&p=17109627&viewfull=1#post17109627) [4](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-103#post-18672860) [5](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-103#post-18675123) [6](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-104#post-18677606) [7](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-104#post-18679741) [8](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-104#post-18680119)
 
 ##Links
 [[EU4 To V2|EU4ToVic2]]  
