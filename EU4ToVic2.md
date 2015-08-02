@@ -58,6 +58,7 @@ Province Conversion Topics
 [[Colonies, Expeditions, and (V2) Protectorates|EU4 To Vic2: Colonies]]  
 [[Resettable Provinces|EU4 To Vic2: Reset Provinces]]  
 [[Forts|EU4 To Vic2: Forts]]
+[[Canals|EU4 To Vic2: Canals]]
 
 Pop Conversion Topics
 ---------------------
