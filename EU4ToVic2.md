@@ -47,8 +47,8 @@ Country Conversion Topics
 [[Colonial Nations|EU4 To Vic2: Colonial Nations]]  
 [[Flags|EU4 To Vic2: Flags]]  
 [[Armies|EU4 To Vic2: Armies]]  
-[[Satellites|EU4 To Vic2: Satellites]]
-[[Spheres|EU4 To Vic2: Spheres]]
+[[Satellites|EU4 To Vic2: Satellites]]  
+[[Spheres|EU4 To Vic2: Spheres]]  
 
 Province Conversion Topics
 --------------------------
