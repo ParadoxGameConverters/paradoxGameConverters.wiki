@@ -27,6 +27,7 @@ General Conversion Topics
 [[Religion Conversion|EU4 To Vic2: Religion]]  
 [[Culture Conversion|EU4 To Vic2: Culture]]  
 [[Changing States|EU4 To Vic2: ChangeStates]]  
+[[Start Date|EU4 To Vic2: Start Date]]  
 
 Country Conversion Topics
 -------------------------
@@ -73,6 +74,7 @@ Decisions/Events Topics
 ---------------
 [[National Formation|EU4 To Vic2: Formable Nations]]  
 [[Country-specific Events|EU4 To Vic2: Country Events]]  
+[[Other Events and Decisions|EU4 To Vic2: Other Events]]  
 
 Mods
 -------
