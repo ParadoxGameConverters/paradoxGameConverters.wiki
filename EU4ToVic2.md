@@ -50,6 +50,7 @@ Country Conversion Topics
 [[Armies|EU4 To Vic2: Armies]]  
 [[Satellites|EU4 To Vic2: Satellites]]  
 [[Spheres|EU4 To Vic2: Spheres]]  
+[[Parties|EU4 To Vic2: Political Parties]]  
 
 Province Conversion Topics
 --------------------------
@@ -62,6 +63,7 @@ Province Conversion Topics
 [[Resettable Provinces|EU4 To Vic2: Reset Provinces]]  
 [[Forts|EU4 To Vic2: Forts]]  
 [[Canals|EU4 To Vic2: Canals]]  
+[[RGOs|EU4 To Vic2: RGOs]]  
 
 Pop Conversion Topics
 ---------------------
