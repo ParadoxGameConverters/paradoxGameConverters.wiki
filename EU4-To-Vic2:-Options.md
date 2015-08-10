@@ -60,20 +60,27 @@ When properly set in the configurations file, this setting should look something
     resetProvinces = "no"
 
 ###Max Literacy
-The maximum literacy a nation will start with. If a nation would otherwise convert with higher literacy, it will be capped to this value. The default is 100%. Note that setting this to less than 10% will begin to cause counter-intuitive behavior. See the [[literacy||EU4 To Vic2: Literacy]] wiki page for more information.  
+The maximum literacy a nation will start with. If a nation would otherwise convert with higher literacy, it will be capped to this value. The default is 100%. Note that setting this to less than 10% will begin to cause counter-intuitive behavior. See the [[literacy|EU4 To Vic2: Literacy]] wiki page for more information.  
+
+This setting is in decimal notation, from 0.0 to 1.0. This matches how Victoria 2 stores literacy internally.
 
 When properly set in the configurations file, this setting should look something like the following.  
 
     max_literacy = 1.0
 
-### Remove type: Which landless nations to remove. Possible values:
-	#	none	remove none of them
-	#	dead	remove ones without cultural backing
-	#	all	remove all of them
-	# Note: if there are not enough V2 tags, some or all of these will be done anyway
-	Removetype = "none"
+###Remove type/Types of Landless Nations to Remove
+Which landless nations to remove. The possible options are 
+* None - all EU4 cores will be converted to Vic2. Nations that have no provinces and no cores will not be converted.  
+* Dead - if a nation has no cores on provinces that share its primary culture, all of its cores will be removed and it will not be converted.  
+* All - any nation with no provinces will have all of its cores removed, and will not be converted.  
 
-	# Liberty Desire Threshold: The threshold value for when colonies are not absorbed. Default 100% (colonies always absorbed)
+The converter's method of handling landless nations is probably out of date given the differences in culture conversion between EU3 and EU4, and how cores fade over time in EU4. For that matter, we don't need to worry about converting too many nations as we did for most of EU3->Vic2's life. So it unlikely you will need to change this option from None, and it may be removed in future version of the converter.
+
+When properly set in the configurations file, this setting should look something like the following.  
+
+  Removetype = "none"
+
+###Liberty Desire Threshold: The threshold value for when colonies are not absorbed. Default 100% (colonies always absorbed)
 	libertyThreshold = 100
 
 	# Convert pop totals: whether or not the total population in a province should be determined from the EU4 game
