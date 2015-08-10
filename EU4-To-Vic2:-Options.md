@@ -78,13 +78,23 @@ The converter's method of handling landless nations is probably out of date give
 
 When properly set in the configurations file, this setting should look something like the following.  
 
-  Removetype = "none"
+    Removetype = "none"
 
-###Liberty Desire Threshold: The threshold value for when colonies are not absorbed. Default 100% (colonies always absorbed)
-	libertyThreshold = 100
+###Liberty Desire Threshold
+Colonies with liberty desire above this value will convert as satellites of their overlord. Colonies with liberty desire below this value will be absorbed on conversion, but cores will remain. The default is 100%, meaning colonies are always absorbed.  
 
-	# Convert pop totals: whether or not the total population in a province should be determined from the EU4 game
-	convertPopTotals = "no"
+This is set from 0 to 100, to match how EU4 stores liberty desire. However, it has been reported that the converter does not calculate liberty desire properly, so even if this setting is changed, all colonial nations may be absorbed during conversion.
+
+When properly set in the configurations file, this setting should look something like the following.  
+
+    libertyThreshold = 100
+
+###Convert pop totals
+Whether or not the total population in a province should be determined from the EU4 game. By default, the total population in each province is unchanged from default Victoria 2 (though the culture, religion, and jobs of all the pops will be changed). If this is set to yes, then the pops will be moved throughout the world based on a number of factors. See the [[pop totals|EU4 To Vic2: Pop Totals]] wiki page for more details.  
+
+When properly set in the configurations file, this setting should look something like the following.  
+
+    convertPopTotals = "no"
 
 ##Previous Discussions  
 [1](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-143#post-19416082) [2](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-143#post-19417077) [3](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-143#post-19417226) [4](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-143#post-19417262) [5](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-143#post-19422831)
