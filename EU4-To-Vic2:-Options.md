@@ -35,6 +35,21 @@ It will typically be in My Documents, and the frontend should find it automatica
 
     V2Documentsdirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Victoria II"
 
+###Victoria 2 Mod Directory
+Used by the frontend to copy the converted mod so that you don't have to. Note that while Victoria 2 may have created a mod directory under My Documents, this needs to be set to the mod directory under the Victoria 2 install location.  
+
+This setting does not get saved to configuration.txt.  
+
+###Converter .exe
+Used by the frontend to start the converter. It should be set automatically.  
+
+This setting does not get saved to configuration.txt.  
+
+###Save game
+Used to instruct the frontend on which game to convert. It must contain the full path and the save game itself. If the EU4 Documents Directory has been set properly, the browse button should easily lead you to the save.  
+
+This setting does not get saved to configuration.txt.  
+
 ###CK2Converted
 This option is defunct and will be removed from future versions of the converter.  
 
