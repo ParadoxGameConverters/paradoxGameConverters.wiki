@@ -9,16 +9,20 @@ It will typically be in the Steam folder, and the frontend should find it automa
     EU4directory = "C:\Program Files (x86)\Steam\SteamApps\common\Europa Universalis IV"  
 
 ###Europa Universalis 4 Documents Directory  
-A path on your computer where Europa Universalis 4 keeps temporary files. It is used to look up mods. 
+A path on your computer where Europa Universalis 4 keeps temporary files. It is used to look up needed mods.  
 
 It will typically be in My Documents, and the frontend should find it automatically. When properly set in the configurations file, it should look something like the following.  
 
     EU4DocumentsDirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Europa Universalis IV"
 
-	# Crusader Kings 2 export directory: a path on your computer where Crusader Kings 2 keeps exported games
-	CK2ExportDirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Crusader Kings II\eu4_export\mod"
+###Crusader Kings 2 export directory
+A path on your computer where Crusader Kings 2 keeps exported games. It is used to look up needed mods. If the game was not a CK2->EU4 conversion game, this does not need to be set.  
 
-	# Victoria 2 directory: a path on your computer where Victoria 2 is installed
+It will typically be in My Documents, and the frontend should find it automatically. When properly set in the configurations file, it should look something like the following.  
+
+    CK2ExportDirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Crusader Kings II\eu4_export\mod"
+
+### Victoria 2 directory: a path on your computer where Victoria 2 is installed
 	V2directory = "D:\Paradox Interactive\Victoria 2"
 
 	# Victoria 2 Documents directory: a path on your computer where Victoria 2 keeps temporary files
