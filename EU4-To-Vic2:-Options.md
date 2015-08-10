@@ -1,5 +1,5 @@
 ##Description
-These options are best set in the frontend, but the descriptions there are somewhat short and potentially cryptic. Here is some more detail on the different options.
+These options are best set in the frontend, but the descriptions there are somewhat short and potentially cryptic. And every so often, it is useful to set them manually. Here is some more detail on the different options.
 
 ###Europa Universalis 4 Directory  
 A path on your computer where Europa Universalis 4 is installed. The converter uses this to look up the various localisations, country colors, the military unit strengths, the continents, the cultures, the religions, the regions, and the colonial regions.  
@@ -8,8 +8,12 @@ It will typically be in the Steam folder, and the frontend should find it automa
  
     EU4directory = "C:\Program Files (x86)\Steam\SteamApps\common\Europa Universalis IV"  
 
-	# Europa Universalis 4 documents directory: a path on your computer where Europa Universalis 4 keeps temporary files
-	EU4DocumentsDirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Europa Universalis IV"
+###Europa Universalis 4 Documents Directory  
+A path on your computer where Europa Universalis 4 keeps temporary files. It is used to look up mods. 
+
+It will typically be in My Documents, and the frontend should find it automatically. When properly set in the configurations file, it should look something like the following.  
+
+    EU4DocumentsDirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Europa Universalis IV"
 
 	# Crusader Kings 2 export directory: a path on your computer where Crusader Kings 2 keeps exported games
 	CK2ExportDirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Crusader Kings II\eu4_export\mod"
