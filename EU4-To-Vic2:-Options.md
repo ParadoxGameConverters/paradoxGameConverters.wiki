@@ -21,28 +21,32 @@ It will typically be in My Documents, and the frontend should find it automatica
 
     CK2ExportDirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Crusader Kings II\eu4_export\mod"
 
-### Victoria 2 directory
-A path on your computer where Victoria 2 is installed. Used to look up a great many items for the converter.
+###Victoria 2 directory
+A path on your computer where Victoria 2 is installed. It isused to look up a great many items for the converter.
 
 If Victoria 2 was installed from Steam, it will typically be in the Steam folder, and the frontend should find it automatically. If Victoria 2 was not installed from Steam, it will be wherever the game was installed, and the frontend will need to be shown where it is. When properly set in the configurations file, it should look something like the following.  
 
     V2directory = "D:\Paradox Interactive\Victoria 2"
 
-### Victoria 2 Documents directory: a path on your computer where Victoria 2 keeps temporary files
-	V2Documentsdirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Victoria II"
+###Victoria 2 Documents directory
+A path on your computer where Victoria 2 keeps temporary files. It is used to look up province adjacencies.  
 
-	# CK2Converted: Whether or not the mod was converted from CK2. Possible values:
-	# 	yes
-	#	no
-	CK2Converted = "no"
+It will typically be in My Documents, and the frontend should find it automatically. When properly set in the configurations file, it should look something like the following.  
 
-	# V2 Game Type: what version of V2 to convert to.  Possible values:
-	#	HOD		Heart of Darkness (3.x)
-	#	HoD-NNM		HoD with the New Nations Mod
-	V2gametype = "HOD"
+    V2Documentsdirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Victoria II"
 
-	# The date on which the game is to start.  Default: 1835.12.1
-	# WARNING: start_date at or prior to 1835.1.1 will, in all likelyhood, crash Victoria!
+###CK2Converted
+This option is defunct and will be removed from future version of the converter.  
+
+###Vic2 Game Type
+What version of Vic2 to convert to. Note that while many options are listed, only the HOD option is currently fully supported. HoD_NNM will hopefully be supported in the future, but Vanilla Vic2 and AHD will likely never be supported.
+
+When properly set in the configurations file, this setting should look something like the following.  
+    V2gametype = "HOD"
+
+###Start Date
+The date on which the game is to start.  Default: 1835.12.1
+WARNING: start_date at or prior to 1835.1.1 will, in all likelyhood, crash Victoria!
 	start_date = 1836.1.1
 
 	# Reset Provinces: Whether or not to reset resettable V2 provinces
