@@ -36,26 +36,37 @@ It will typically be in My Documents, and the frontend should find it automatica
     V2Documentsdirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Victoria II"
 
 ###CK2Converted
-This option is defunct and will be removed from future version of the converter.  
+This option is defunct and will be removed from future versions of the converter.  
 
 ###Vic2 Game Type
 What version of Vic2 to convert to. Note that while many options are listed, only the HOD option is currently fully supported. HoD_NNM will hopefully be supported in the future, but Vanilla Vic2 and AHD will likely never be supported.
 
 When properly set in the configurations file, this setting should look something like the following.  
+
     V2gametype = "HOD"
 
 ###Start Date
-The date on which the game is to start.  Default: 1835.12.1
-WARNING: start_date at or prior to 1835.1.1 will, in all likelyhood, crash Victoria!
-	start_date = 1836.1.1
+The date on which the Vic2 game is to start.  The default is January first 1836. Note that setting this to January first 1835 or before will, in all likelyhood, crash Victoria 2! Though with more modding, that could be a valid option.
 
-	# Reset Provinces: Whether or not to reset resettable V2 provinces
-	resetProvinces = "no"
+When properly set in the configurations file, this setting should look something like the following.  
 
-	# The maximum literacy a nation will start with. Default 100%
-	max_literacy = 1.0
+    start_date = 1836.1.1
 
-	# Remove type: Which landless nations to remove. Possible values:
+###Reset Provinces
+Provinces that are marked as 'resettable' in the province mappings will be reset to the vanilla Victoria 2 state. Most often used for 'decolonizing' western Africa.
+
+When properly set in the configurations file, this setting should look something like the following.  
+
+    resetProvinces = "no"
+
+###Max Literacy
+The maximum literacy a nation will start with. If a nation would otherwise convert with higher literacy, it will be capped to this value. The default is 100%. Note that setting this to less than 10% will begin to cause counter-intuitive behavior. See the [[literacy||EU4 To Vic2: Literacy]] wiki page for more information.  
+
+When properly set in the configurations file, this setting should look something like the following.  
+
+    max_literacy = 1.0
+
+### Remove type: Which landless nations to remove. Possible values:
 	#	none	remove none of them
 	#	dead	remove ones without cultural backing
 	#	all	remove all of them
