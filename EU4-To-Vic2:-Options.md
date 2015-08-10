@@ -1,5 +1,4 @@
-##Description
-These options are best set in the frontend, but the descriptions there are somewhat short and potentially cryptic. And every so often, it is useful to set them manually. Here is some more detail on the different options.
+These options are best set in the frontend, but the descriptions there are somewhat short and potentially cryptic. And every so often, it is useful to set them manually by editing configuration.txt and then running the converter manually. Here is some more detail on the different options.
 
 ###Europa Universalis 4 Directory  
 A path on your computer where Europa Universalis 4 is installed. The converter uses this to look up the various localisations, country colors, the military unit strengths, the continents, the cultures, the religions, the regions, and the colonial regions.  
@@ -22,10 +21,14 @@ It will typically be in My Documents, and the frontend should find it automatica
 
     CK2ExportDirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Crusader Kings II\eu4_export\mod"
 
-### Victoria 2 directory: a path on your computer where Victoria 2 is installed
-	V2directory = "D:\Paradox Interactive\Victoria 2"
+### Victoria 2 directory
+A path on your computer where Victoria 2 is installed. Used to look up a great many items for the converter.
 
-	# Victoria 2 Documents directory: a path on your computer where Victoria 2 keeps temporary files
+If Victoria 2 was installed from Steam, it will typically be in the Steam folder, and the frontend should find it automatically. If Victoria 2 was not installed from Steam, it will be wherever the game was installed, and the frontend will need to be shown where it is. When properly set in the configurations file, it should look something like the following.  
+
+    V2directory = "D:\Paradox Interactive\Victoria 2"
+
+### Victoria 2 Documents directory: a path on your computer where Victoria 2 keeps temporary files
 	V2Documentsdirectory = "C:\Users\Stephen\Documents\Paradox Interactive\Victoria II"
 
 	# CK2Converted: Whether or not the mod was converted from CK2. Possible values:
