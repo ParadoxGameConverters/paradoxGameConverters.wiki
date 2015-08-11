@@ -2,69 +2,68 @@
 Religions are relevant two places in Victoria 2: as the primary religions of nations, and as the religions of pops. The nuances of pops' religions is further discussed on the [[pops culture and religions|EU4 To Vic2: Pop Cultures and Religions]] wiki page and the [[minority pops|EU4 To Vic2: Minor Pops]] wiki page. But in both cases, an EU4 religion must become a Victoria 2 religion. These are simply mapped from one to the other, with the occasional extra condition. The mappings are in religionMap.txt, and are listed here for reference.
 
 
-|Vic2 Religion|EU4 Religion|Extra Conditions|
+|Vic2 Religion|EU4 Religion|Notes|
 |----------|--------|--------|
-|catholic|catholic||
-|cathar|cathar||
-|fraticelli|fraticelli||
-|waldensian|waldensian||
-|lollard|lollard||
+|Catholic|catholic||
+|Cathar|cathar||
+|Fraticelli|fraticelli||
+|Waldensian|waldensian||
+|Lollard|lollard||
 |catholic_heresy|catholic_heresy||
-|protestant|protestant||
-|protestant|reformed||
+|Protestant|protestant||
+|Protestant|reformed||
 |protestant_heresy|protestant_heresy||
 |protestant_heresy|reformed_heresy||
-|orthodox|orthodox||
-|bogomilist|bogomilist||
+|Orthodox|orthodox||
+|Bogomilist|bogomilist||
 |monothelite|monothelite||
-|iconoclast|iconoclast||
+|Iconoclast|iconoclast||
 |paulician|paulician||
 |orthodox_heresy|orthodox_heresy||
-|coptic|coptic||
-|monophysite|monophysite||
-|nestorian|nestorian||
+|Coptic|coptic||
+|Monophysite|monophysite||
+|Nestorian|nestorian||
 |messalian|messalian||
-|sunni|sunni||
-|zikri|zikri||
-|yazidi|yazidi||
+|Sunni|sunni||
+|Zikri|zikri||
+|Yazidi|yazidi||
 |sunni_heresy|sunni_heresy||
-|shiite|shiite||
-|hurufi|hurufi||
-|druze|druze||
+|Shiite|shiite||
+|Hurufi|hurufi||
+|Druze|druze||
 |shiite_heresy|shiite_heresy||
-|ibadi|ibadi||
+|Ibadi|ibadi||
 |kharijite|kharijite||
-|mahayana|confucianism||
-|mahayana|mahayana||
-|gelugpa|buddhism|only in Tibet or Oirat Horde||
-|theravada|buddhism||
-|sikh|sikhism||
-|hindu|hinduism||
-|shinto|shinto||
-|jain|jain||
-|gelugpa|vajrayana||
-|animist|animism||
-|shamanism|shamanism||
-|totemism|totemism||
-|norse_pagan_reformed|norse_pagan_reformed||
-|tengri_pagan_reformed|tengri_pagan_reformed||
-|baltic_pagan_reformed|baltic_pagan_reformed||
-|finnish_pagan_reformed|finnish_pagan_reformed||
-|aztec_reformed|aztec_reformed||
-|slavic_pagan_reformed|slavic_pagan_reformed||
-|west_african_pagan_reformed|west_african_pagan_reformed||
-|hellenic_pagan|hellenic_pagan||
-|inca_reformed|inca_reformed||
-|zun_pagan_reformed|zun_pagan_reformed||
-|inti|inti||
+|Mahayana|confucianism||
+|Mahayana|mahayana||
+|Gelugpa|buddhism|only in Tibet or Oirat Horde||
+|Theravada|buddhism||
+|Sikh|sikhism||
+|Hindu|hinduism||
+|Shinto|shinto||
+|Jain|jain||
+|Gelugpa|vajrayana||
+|Animist|animism||
+|Shamanist|shamanism||
+|Totemism|totemism||
+|Norse|norse_pagan_reformed||
+|Tengri|tengri_pagan_reformed||
+|Baltic|baltic_pagan_reformed||
+|Finnish|finnish_pagan_reformed||
+|Aztec|aztec_reformed||
+|Slavic|slavic_pagan_reformed||
+|West African|west_african_pagan_reformed||
+|Hellenic|hellenic_pagan||
+|Incan|inca_reformed||
+|Zun|zun_pagan_reformed||
+|Inti|inti||
 |mayan|mesoamerican_religion||
-|nahuatl|nahuatl||
-|zoroastrian|zoroastrian||
-|zoroastrian|zoroastrian_heresy||
-|manichean|manichean||
-|mazdaki|mazdaki||
-|zoroastrian_heresy|zoroastrian_heresy||
-|jewish|jewish||
+|Nahuatl|nahuatl||
+|Zoroastrian|zoroastrian||
+|Zoroastrian Heresies|zoroastrian_heresy||
+|Manichean|manichean||
+|Mazdaki|mazdaki||
+|Jewish|jewish||
 |samaritan|samaritan||
 |karaite|karaite||
 |jewish_heresy|jewish_heresy||
@@ -72,7 +71,8 @@ Religions are relevant two places in Victoria 2: as the primary religions of nat
 
 ##Added religions
 The following religions have been added to Victoria 2 to allow for better conversions. There are even new icons for these religions.
-
+|New Religion|Notes|
+|----------|--------|
 
 
 
