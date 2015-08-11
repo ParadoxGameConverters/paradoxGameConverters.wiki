@@ -70,10 +70,55 @@ Religions are relevant two places in Victoria 2: as the primary religions of nat
 
 
 ##Added religions
-The following religions have been added to Victoria 2 to allow for better conversions. There are even new icons for these religions.
+The following religions have been added to Victoria 2 to allow for better conversions. There are even new icons for these religions.  
+
 |New Religion|Notes|
 |----------|--------|
-
+|Cathar||
+|Fraticelli||
+|Waldensian||
+|Lollard||
+|catholic_heresy|Missing Localization|
+|protestant_heresy|Missing Localization|
+|Bogomilist||
+|monothelite|Missing Localization|
+|Iconoclast||
+|paulician|Missing Localization|
+|orthodox_heresy|Missing Localization|
+|Monophysite||
+|Nestorian||
+|messalian||Missing Localization|
+|Zikri||
+|Yazidi||
+|sunni_heresy|Missing Localization|
+|Hurufi||
+|Druze||
+|shiite_heresy|Missing Localization|
+|Ibadi||
+|kharijite|Missing Localization|
+|samaritan|Missing Localization|
+|karaite|Missing Localization|
+|jewish_heresy|Missing Localization|
+|Jain||
+|Norse||
+|Tengri||
+|Baltic||
+|Finnish||
+|Aztec||
+|Slavic||
+|West African||
+|Zun||
+|Hellenic||
+|Incan||
+|Shamanism||
+|Totemism||
+|mayan|Missing Localization|
+|Nahuatl||
+|Inti||
+|Zoroastrian||
+|Manichean||
+|Mazdaki||
+|Zoroastrian Heresies||
 
 
 ##Previous Discussions
