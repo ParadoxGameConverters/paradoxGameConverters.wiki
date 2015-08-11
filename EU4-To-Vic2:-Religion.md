@@ -99,7 +99,7 @@ The following religions have been added to Victoria 2 to allow for better conver
 |samaritan|Missing Localization|
 |karaite|Missing Localization|
 |jewish_heresy|Missing Localization|
-|Jain||
+|Jain|No new icon|
 |Norse||
 |Tengri||
 |Baltic||
