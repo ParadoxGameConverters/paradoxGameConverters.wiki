@@ -1,5 +1,5 @@
 ##Overview
-Religions are relevant two places in Victoria 2: as the primary religions of nations, and as the religions of pops. The nuances of pops' religions is further discussed on the [[pops culture and religions|EU4 To Vic2: Pop Cultures and Religions]] wiki page and the [[minority pops||EU4 To Vic2: Minor Pops]] wiki page. But in both cases, an EU4 religion must become a Victoria 2 religion. These are simply mapped from one to the other, with the occasional extra condition. The mappings are in religionMap.txt, and are listed here for reference.
+Religions are relevant two places in Victoria 2: as the primary religions of nations, and as the religions of pops. The nuances of pops' religions is further discussed on the [[pops culture and religions|EU4 To Vic2: Pop Cultures and Religions]] wiki page and the [[minority pops|EU4 To Vic2: Minor Pops]] wiki page. But in both cases, an EU4 religion must become a Victoria 2 religion. These are simply mapped from one to the other, with the occasional extra condition. The mappings are in religionMap.txt, and are listed here for reference.
 
 
 |Vic2 Religion|EU4 Religion|Extra Conditions|
