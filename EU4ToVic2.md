@@ -27,7 +27,6 @@ General Conversion Topics
 [[Configuration Options|EU4 To Vic2: Options]]  
 [[Religion Conversion|EU4 To Vic2: Religion]]  
 [[Culture Conversion|EU4 To Vic2: Culture]]  
-[[Changing States|EU4 To Vic2: ChangeStates]]  
 [[Start Date|EU4 To Vic2: Start Date]]  
 [[EU4 Random World|EU4 To Vic2: Random World]]  
 
