@@ -38,6 +38,7 @@ Country Conversion Topics
 [[Tech AI|Vic2 To HoI3: TechAI]]  
 [[Manpower pool|Vic2 To HoI3: Manpower Pool]]  
 [[Political Parties|Vic2 To HoI3: Parties]]  
+[[Technology|Vic2 to HoI3: Technology]]  
 
 Province Conversion Topics
 --------------------------
