@@ -1,4 +1,5 @@
 National Unity is set to  
+
     70 + revanchism * 20 + war_exhaustion / 2.5
 
 ##Previous Discussions
