@@ -49,16 +49,10 @@ Technology mostly maps directly from Vic2 to HoI3. The mappings are defined in t
 |Heavy Armament Dunno|Light Tank Brigade 1918|
 ||AT Barrel & Sights 1918|
 ||AT Ammo & Muzzle 1918|
-	}
-	link = {
-		v2_inv = tankette
-		lighttank_gun = 1		# 1918
-		lighttank_armour = 1		# 1918
-		lighttank_reliability = 1	# 1918
-	}
-	link = {
-		v2_inv = light_tank
-		lighttank_gun = 2		# 1936
+|Tankette|Light Tank Gun 1918|
+||Light Tank Armour 1918|
+||Light Tank Reliability 1918|
+|Light Tank|Light Tank Gun 1936|
 		lighttank_armour = 2		# 1936
 		lighttank_engine = 2		# 1936
 		lighttank_reliability = 2	# 1936
