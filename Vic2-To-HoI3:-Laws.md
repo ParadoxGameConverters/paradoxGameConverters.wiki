@@ -56,13 +56,8 @@ Slider Position|HoI3 Training Law
 40% and below|Minimal Training
 
 
-Discussions on the Forum
-------------------------
-https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-4#post-13409430  
-https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-4#post-13409522  
-https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-4#post-13411304  
-https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-5#post-13411415  
-https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-24#post-19252013  
+##Previous Discussions
+[1](https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-4#post-13409430) [2](https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-4#post-13409522) [3](https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-4#post-13411304) [4](https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-5#post-13411415) [5](https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-24#post-19252013)  
 
 ##Links
 [[Vic2 To Hoi3|Vic2 To Hoi3]]  
