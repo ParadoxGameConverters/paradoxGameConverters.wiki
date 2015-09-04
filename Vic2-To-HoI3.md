@@ -29,16 +29,17 @@ Country Conversion Topics
 -------------------------
 [[Leaders and Politicians|Vic2 To HoI3: Leaders And Politicians]]  
 [[Governments|Vic2 To HoI3: Governments]]  
-[[Theaters|Vic2 To HoI3: Theaters]]  
 [[Laws|Vic2 To HoI3: Laws]]  
 [[National Unity|Vic2 To HoI3: National Unity]]  
 [[Neutrality|Vic2 To HoI3: Neutrality]]  
-[[Threat|Vic2 To HoI3: Threat]]  
 [[Flags|Vic2 To HoI3: Flags]]  
-[[Tech AI|Vic2 To HoI3: TechAI]]  
-[[Manpower pool|Vic2 To HoI3: Manpower Pool]]  
 [[Political Parties|Vic2 To HoI3: Parties]]  
-[[Technology|Vic2 to HoI3: Technology]]  
+[[Technology|Vic2 to HoI3: Technology]] 
+[[Relations|Vic2 to HoI3: Relations]] 
+[[Theaters (not converted)|Vic2 To HoI3: Theaters]]  
+[[Threat (not converted)|Vic2 To HoI3: Threat]]  
+[[Tech AI (not converted)|Vic2 To HoI3: TechAI]]  
+[[Manpower pool (not converted)|Vic2 To HoI3: Manpower Pool]]  
 
 Province Conversion Topics
 --------------------------
