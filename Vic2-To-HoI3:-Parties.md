@@ -46,11 +46,8 @@ Popularity
 ----------
 Popularity is set the amount of the Vic2 upper house controlled by the parties ideology, divided among all parties of that ideology.
 
-Discussions on the forums
--------------------------
-https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-22#post-19089228  
-https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-22#post-19089443  
-https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-22#post-19089644\
+##Previous Discussions
+[1](https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-22#post-19089228) [2](https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-22#post-19089443)[3](https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-22#post-19089644)  
 
 ##Links
 [[Vic2 To Hoi3|Vic2 To Hoi3]]  
