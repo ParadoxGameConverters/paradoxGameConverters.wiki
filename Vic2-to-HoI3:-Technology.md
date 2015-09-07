@@ -175,246 +175,95 @@ Technology mostly maps directly from Vic2 to HoI3. The mappings are defined in t
 ||heavycruiser_engine = 2		# 1934|
 ||heavycruiser_armour = 2		# 1934|
 ||heavycruiser_antiaircraft = 1	# 1918|
-	}
-	link = {
-		v2_inv = modern_cruisers 
-		lightcruiser_armament = 3	# 1936
-		lightcruiser_engine = 3		# 1936
-		lightcruiser_antiaircraft = 2	# 1934
-		heavycruiser_armament = 3	# 1936
-		heavycruiser_engine = 3		# 1936
-		heavycruiser_antiaircraft = 2	# 1934
-	}
-	link = {
-		v2_inv = advanced_battleships 
-		battlecruiser_antiaircraft = 1	# 1918
-		battlecruiser_engine = 2	# 1934
-		battlecruiser_armour = 2	# 1934
-		battleship_antiaircraft = 1	# 1918
-		battleship_engine = 2		# 1934
-		battleship_armour = 2		# 1934
-		capitalship_armament = 2	# 1934
-	}
-	link = {
-		v2_inv = modern_battleships 
-		battlecruiser_antiaircraft = 2	# 1934
-		battlecruiser_engine = 3	# 1936
-		battlecruiser_armour = 3	# 1936
-		battleship_antiaircraft = 2	# 1934
-		battleship_engine = 3		# 1936
-		battleship_armour = 3		# 1936
-	}
-	link = {
-		v2_tech = advanced_naval_design		# Navy Engineering 1900
-	}	
-	link = {
-		v2_inv = on_board_recon_aircraft
-	}
-	link = {
-		v2_inv = gun_hydraulics 
-	}
-	link = {
-		v2_inv = heavy_armour_plates
-		destroyer_armour = 1		# 1918
-		lightcruiser_armour = 1		# 1918
-		heavycruiser_armour = 1		# 1918
-	}
-	link = {
-		v2_inv = large_hull_form 
-	}
-	link = {
-		v2_tech = modern_naval_design		# Navy Engineering 1919
-	}	
-	link = {
-		v2_inv = wireless
-		electronic_mechanical_egineering = 1 # 1926
-		radio_technology = 1		# 1930
-		radio_detection_equipment = 1	# 1936
-		radio = 1			# 1936
-	}
-	link = {
-		v2_inv = advanced_fire_control 
-		electronic_mechanical_egineering = 1 # 1926
-		census_tabulation_machine = 1	# 1936
-		mechnical_computing_machine = 1	# 1938
-	}
-	link = {
-		v2_inv = 15_inch_main_armament 
-		capitalship_armament = 3	# 1936
-	}
-	link = {
-		v2_tech = naval_directionism		# Navy Science 1900
-	}	
-	link = {
-		v2_inv = political_lobbying 
-	}
-	link = {
-		v2_inv = military_political_decision_making 
-	}
-	link = {
-		v2_inv = local_military_government 
-	}
-	link = {
-		v2_tech = naval_integration		# Navy Science 1919
-	}	
-	link = {
-		v2_inv = war_gamming 
-	}
-	link = {
-		v2_inv = combined_arms_planning 
-	}
-	link = {
-		v2_tech = naval_nco_training		# Navy Leadership 1900
-	}	
-	link = {
-		v2_inv = literate_ncos 
-	}
-	link = {
-		v2_inv = nco_combat_station_training 
-	}
-	link = {
-		v2_inv = nco_tactical_training 
-	}
-	link = {
-		v2_tech = modern_naval_training		# Navy Leadership 1919
-	}
-	link = {
-		v2_inv = amphibious_warfare_training 
-	}
-	link = {
-		v2_inv = naval_exercises
-	}
+|modern_cruisers|lightcruiser_armament = 3	# 1936|
+||lightcruiser_engine = 3		# 1936|
+||lightcruiser_antiaircraft = 2	# 1934|
+||heavycruiser_armament = 3	# 1936|
+||heavycruiser_engine = 3		# 1936|
+||heavycruiser_antiaircraft = 2	# 1934|
+|advanced_battleships|battlecruiser_antiaircraft = 1	# 1918|
+||battlecruiser_engine = 2	# 1934|
+||battlecruiser_armour = 2	# 1934|
+||battleship_antiaircraft = 1	# 1918|
+||battleship_engine = 2		# 1934|
+||battleship_armour = 2		# 1934|
+||capitalship_armament = 2	# 1934|
+|modern_battleships|battlecruiser_antiaircraft = 2	# 1934||
+||battlecruiser_engine = 3	# 1936|
+||battlecruiser_armour = 3	# 1936|
+||battleship_antiaircraft = 2	# 1934|
+||battleship_engine = 3		# 1936|
+||battleship_armour = 3		# 1936|
+|advanced_naval_design		# Navy Engineering 1900||
+|on_board_recon_aircraft||
+|gun_hydraulics||
+|heavy_armour_plates|destroyer_armour = 1		# 1918|
+||lightcruiser_armour = 1		# 1918|
+||heavycruiser_armour = 1		# 1918|
+|large_hull_form||
+|modern_naval_design		# Navy Engineering 1919||
+|wireless|electronic_mechanical_egineering = 1 # 1926|
+||radio_technology = 1		# 1930|
+||radio_detection_equipment = 1	# 1936|
+||radio = 1			# 1936|
+|advanced_fire_control|electronic_mechanical_egineering = 1 # 1926|
+||census_tabulation_machine = 1	# 1936|
+||mechnical_computing_machine = 1	# 1938|
+|15_inch_main_armament|capitalship_armament = 3	# 1936|
+|naval_directionism		# Navy Science 1900||
+|political_lobbying||
+|military_political_decision_making||
+|local_military_government||
+|naval_integration		# Navy Science 1919||
+|war_gamming||
+|combined_arms_planning||
+|naval_nco_training		# Navy Leadership 1900||
+|literate_ncos||
+|nco_combat_station_training||
+|nco_tactical_training||
+|modern_naval_training		# Navy Leadership 1919||
+|amphibious_warfare_training||
+|naval_exercises||
+|electrical_power_generation	# Industry Power 1900|agriculture = 1			# 1918|
+|direct_current|agriculture = 2			# 1932|
+|alternating_current|agriculture = 3			# 1934|
+|polyphase_system|agriculture = 2			# 1932|
+||electronic_mechanical_egineering = 1 # 1926|
+||radio_technology = 1		# 1930|
+||census_tabulation_machine = 1	# 1936|
+|shift_work			# Industry Mechanization 1900|construction_engineering = 1	# 1918|
+||industral_production = 2	# 1932|
+|electric_furnace 		# Industry Metallurgy 1900|raremetal_refinning_techniques = 1 # 1936|
+|stainless_steel|steel_production = 1 		# 1936|
+|integral_rail_system 		# Industry Infrastructure 1898|coal_processing_technologies = 1 # 1936|
+|limited_access_roads 		# Industry Infrastructure 1919|supply_transportation = 1	# 1936|
+||supply_organisation = 1		# 1936|
+|synthetic_polymers 		# Industry Chemistry 1919|oil_to_coal_conversion = 1	# 1936|
+|rayon|rocket_tests = 1		# 1936|
+|bakelite|oil_refinning = 1		# 1936|
+|organizational_development	# Commerce Organization 1900|industral_efficiency = 1	# 1918|
+|i_scientific_management|industral_efficiency = 2	# 1932|
+|human_resource_development|industral_efficiency = 3	# 1934|
+|social_alienation		# Culture (Social Thought) 1900|education = 1			# 1936|
+|the_revolt_of_the_masses|education = 2			# 1938|
+|the_decline_of_the_west_and_the_lost_generation|education = 2			# 1938|
+|mass_politics			# Culture (Political Thought) 1900||
+|the_doctrine_of_fascism|civil_defence = 1		# 1936|
+|paramilitary_groups|militia_smallarms = 2		# 1934|
+||militia_support = 2		# 1934|
+||militia_guns = 2		# 1934|
+||militia_at = 2			# 1934|
+|the_police_state|civil_defence = 1		# 1936|
+|behaviorism			# Culture (Psychology) 1900||
+|mass_advertising|electronic_mechanical_egineering = 1 # 1926|
+||radio_technology = 1		# 1930|
+||census_tabulation_machine = 1	# 1936|
+|national_radio_networks|electronic_mechanical_egineering = 1 # 1926|
+||radio_technology = 1		# 1930|
+||radio_detection_equipment = 1	# 1936|
+||radio = 1			# 1936|
+|the_talkies||
 
-# Industry -> Industry
-
-	link = {
-		v2_tech = electrical_power_generation	# Industry Power 1900
-		agriculture = 1			# 1918
-	}
-	link = {
-		v2_inv = direct_current
-		agriculture = 2			# 1932
-	}
-	link = {
-		v2_inv = alternating_current
-		agriculture = 3			# 1934
-	}
-	link = {
-		v2_inv = polyphase_system
-		agriculture = 2			# 1932
-		electronic_mechanical_egineering = 1 # 1926
-		radio_technology = 1		# 1930
-		census_tabulation_machine = 1	# 1936
-	}
-	link = {
-		v2_tech = shift_work			# Industry Mechanization 1900
-		construction_engineering = 1	# 1918
-		industral_production = 2	# 1932
-	}
-	link = {
-		v2_tech = electric_furnace 		# Industry Metallurgy 1900
-		raremetal_refinning_techniques = 1 # 1936
-	}
-	link = {
-		v2_inv = stainless_steel
-		steel_production = 1 		# 1936
-	}
-	link = {
-		v2_tech = integral_rail_system 		# Industry Infrastructure 1898
-		coal_processing_technologies = 1 # 1936
-	}
-	link = {
-		v2_tech = limited_access_roads 		# Industry Infrastructure 1919
-		supply_transportation = 1	# 1936
-		supply_organisation = 1		# 1936
-	}
-	link = {
-		v2_tech = synthetic_polymers 		# Industry Chemistry 1919
-		oil_to_coal_conversion = 1	# 1936
-	}
-	link = {
-		v2_inv = rayon
-		rocket_tests = 1		# 1936
-	}
-	link = {
-		v2_inv = bakelite
-		oil_refinning = 1		# 1936
-	}
-
-# Commerce (Organization) -> Industry Efficiency
-	
-	link = {
-		v2_tech = organizational_development	# Commerce Organization 1900
-		industral_efficiency = 1	# 1918
-	}
-	link = {
-		v2_inv = i_scientific_management
-		industral_efficiency = 2	# 1932
-	}
-	link = {
-		v2_inv = human_resource_development
-		industral_efficiency = 3	# 1934
-	}
-	
-# Culture (Social Thought) -> Education
-
-	link = {
-		v2_tech = social_alienation		# Culture (Social Thought) 1900
-		education = 1			# 1936
-	}
-	link = {
-		v2_inv = the_revolt_of_the_masses
-		education = 2			# 1938
-	}
-	link = {
-		v2_inv = the_decline_of_the_west_and_the_lost_generation
-		education = 2			# 1938
-	}
-
-# Culture (Political Thought) -> Civil Defence, and alternate path for Militia tech
-	
-	link = {
-		v2_tech = mass_politics			# Culture (Political Thought) 1900
-	}
-	link = {
-		v2_inv = the_doctrine_of_fascism
-		civil_defence = 1		# 1936
-	}
-	link = {
-		v2_inv = paramilitary_groups
-		militia_smallarms = 2		# 1934
-		militia_support = 2		# 1934
-		militia_guns = 2		# 1934
-		militia_at = 2			# 1934
-	}
-	link = {
-		v2_inv = the_police_state
-		civil_defence = 1		# 1936
-	}
-
-# Culture (Psychology) -> alternate path to Radio
-
-	link = {
-		v2_tech = behaviorism			# Culture (Psychology) 1900
-	}
-	link = {
-		v2_inv = mass_advertising
-		electronic_mechanical_egineering = 1 # 1926
-		radio_technology = 1		# 1930
-		census_tabulation_machine = 1	# 1936
-	}
-	link = {
-		v2_inv = national_radio_networks
-		electronic_mechanical_egineering = 1 # 1926
-		radio_technology = 1		# 1930
-		radio_detection_equipment = 1	# 1936
-		radio = 1			# 1936
-	}
-	link = {
-		v2_inv = the_talkies
-	}
-
-}
 
 ##Links
 [[Vic2 To Hoi3|Vic2 To Hoi3]]  
