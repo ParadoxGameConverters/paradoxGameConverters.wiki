@@ -53,223 +53,128 @@ Technology mostly maps directly from Vic2 to HoI3. The mappings are defined in t
 ||Light Tank Armour 1918|
 ||Light Tank Reliability 1918|
 |Light Tank|Light Tank Gun 1936|
-		lighttank_armour = 2		# 1936
-		lighttank_engine = 2		# 1936
-		lighttank_reliability = 2	# 1936
-		tank_brigade = 1		# 1936
-		tank_gun = 1			# 1936
-		tank_armour = 1			# 1936
-		tank_engine = 1			# 1936
-		tank_reliability = 1		# 1936
-	}
-	link = {
-		v2_inv = armoured_cars
-		armored_car_armour = 1		# 1918
-		armored_car_gun = 1		# 1918
-	}
-	link = {
-		v2_inv = anti_aircraft_artillery 
-		aa_barrell_ammo = 1		# 1918
-		aa_carriage_sights = 1		# 1918
-	}
-	link = {
-		v2_inv = improved_anti_aircraft_artillery 
-		aa_barrell_ammo = 2		# 1936
-		aa_carriage_sights = 2		# 1936
-	}
-	link = {
-		v2_inv = light_artillery
-		art_barrell_ammo = 2		# 1932
-		art_carriage_sights = 2		# 1932
-	}
-	link = {
-		v2_inv = medium_artillery 
-		art_barrell_ammo = 3		# 1934
-		art_carriage_sights = 3		# 1934
-	}
-	link = {
-		v2_inv = heavy_artillery 
-		art_barrell_ammo = 4		# 1936
-		art_carriage_sights = 4		# 1936
-	}
-	link = {
-		v2_tech = military_directionism		# Army Science 1900
-	}
-	link = {
-		v2_inv = army_political_lobbying
-	}
-	link = {
-		v2_inv = army_military_political_decision_making 
-	}
-	link = {
-		v2_inv = army_local_military_government 
-	}
-	link = {
-		v2_tech = aeronautics			# Army Science 1914
-	}
-	link = {
-		v2_inv = early_interwar_bombers 
-		twin_engine_aircraft_design = 1	# 1918
-		bomber_targerting_focus = 1	# 1918
-	}
-	link = {
-		v2_inv = late_interwar_bombers
-		basic_aeroengine = 1		# 1936
-		basic_medium_fueltank = 1	# 1936
-		basic_twin_engine_airframe = 1	# 1936
-		bomber_targerting_focus = 2	# 1936
-	}
-	link = {
-		v2_inv = early_interwar_fighters
-		single_engine_aircraft_design = 1 # 1918
-		fighter_targerting_focus = 1	# 1918
-	}
-	link = {
-		v2_inv = late_interwar_fighters 
-		basic_aeroengine = 1		# 1936
-		basic_small_fueltank = 1	# 1936
-		basic_single_engine_airframe = 1 # 1936
-	}
-	link = {
-		v2_inv = t_air_superiority
-		basic_aircraft_machinegun = 1	# 1936
-		fighter_pilot_training = 1	# 1918
-		interception_tactics = 1	# 1918
-	}
-	link = {
-		v2_inv = flying_circus_doctrine 
-		fighter_pilot_training = 1	# 1918
-		fighter_targerting_focus = 2	# 1936
-	}
-	link = {
-		v2_inv = force_substitution_doctrine 
-		fighter_groundcrew_training = 1	# 1918
-		fighter_ground_control = 1	# 1918
-		basic_four_engine_airframe = 1	# 1936
-	}
-	link = {
-		v2_inv = battlefield_destruction_doctrine 
-		basic_bomb = 1			# 1936
-		cas_pilot_training = 1		# 1918
-		cas_groundcrew_training = 1	# 1918
-		ground_attack_tactics = 1	# 1918
-		forward_air_control = 1		# 1918
-		battlefield_interdiction = 1	# 1918
-	}
-	link = {
-		v2_inv = operational_destruction_doctrine 
-		basic_bomb = 1			# 1936
-		bomber_targerting_focus = 2	# 1936
-		tac_pilot_training = 1		# 1918
-		tac_groundcrew_training = 1	# 1918
-		logistical_strike_tactics = 1	# 1918
-		installation_strike_tactics = 1	# 1918
-		airbase_strike_tactics = 1	# 1918
-		tactical_air_command = 1	# 1918
-	}
-	link = {
-		v2_inv = strategic_destruction_doctrine 
-		basic_bomb = 1			# 1936
-		basic_four_engine_airframe = 1	# 1936
-		basic_strategic_bomber = 1	# 1937
-		heavy_bomber_pilot_training = 1	# 1918
-		heavy_bomber_groundcrew_training = 1 # 1918
-		strategic_bombardment_tactics = 1 # 1918
-		strategic_air_command = 1	# 1918
-	}
-	link = {
-		v2_tech = army_nco_training		# Army Leadership 1900
-		operational_level_command_structure = 1 # 1918
-	}
-	link = {
-		v2_tech = great_war_experience		# Army Leadership 1919
-		central_planning = 1		# 1918
-		operational_level_command_structure = 2 # 1936
-		engineer_brigade_activation = 1	# 1935
-	}
-
-# Navy -> Naval Tech and Naval Doctrine, plus Naval Air Doctrines and Radio tech
-
-	link = {
-		v2_tech = high_sea_battle_fleet		# Navy Doctrine 1900
-		destroyer_technology = 1	# 1918
-	}	
-	link = {
-		v2_inv = offensive_attitude
-	}
-	link = {
-		v2_inv = defensive_attitude
-	}
-	link = {
-		v2_tech = modern_naval_doctrine		# Navy Doctrine 1919
-		sea_lane_defence = 1		# 1936
-		fleet_auxiliary_carrier_doctrine = 1 # 1936
-		fleet_auxiliary_submarine_doctrine = 1 # 1936
-	}
-	link = {
-		v2_inv = decisive_firepower_doctrine
-	}
-	link = {
-		v2_inv = naval_firepower_doctrine 
-	}
-	link = {
-		v2_tech = steam_turbine_ships		# Ship Construction 1900
-		destroyer_technology = 1	# 1918
-		destroyer_armament = 1		# 1918
-		destroyer_engine = 1		# 1918
-		lightcruiser_technology = 1	# 1918
-		lightcruiser_armament = 1	# 1918
-		lightcruiser_engine = 1		# 1918
-		heavycruiser_technology = 1	# 1918
-		heavycruiser_armament = 1	# 1918
-		heavycruiser_engine = 1		# 1918
-		submarine_technology = 1	# 1918
-		submarine_antiaircraft = 1	# 1918
-		submarine_engine = 1		# 1918
-		submarine_hull = 1		# 1918
-		submarine_torpedoes = 1		# 1918
-	}	
-	# Originally "Steam Turbine Ships" also had: light crusiers, battlecruisers, oceangoing submarines
-	link = {
-		v2_inv = dreadnoughts
-		battlecruiser_technology = 1	# 1918
-		battlecruiser_engine = 1	# 1918
-		battlecruiser_armour = 1	# 1918
-		battleship_technology = 1 	# 1918
-		battleship_engine = 1		# 1918
-		battleship_armour = 1		# 1918
-		capitalship_armament = 1	# 1918
-	}
-	link = {
-		v2_tech = oil_driven_ships		# Ship Construction 1919
-		destroyer_armament = 2		# 1934
-		destroyer_antiaircraft = 1	# 1918
-		destroyer_engine = 2		# 1934
-		destroyer_armour = 2		# 1934
-		cag_development = 1		# 1918
-		escort_carrier_technology = 1	# 1918
-		carrier_technology = 1		# 1918
-		carrier_antiaircraft = 1	# 1918
-		carrier_engine = 1		# 1918
-		carrier_armour = 1		# 1918
-		carrier_hanger = 1		# 1918
-		submarine_technology = 2	# 1934
-		submarine_antiaircraft = 2	# 1934
-		submarine_engine = 2		# 1934
-		submarine_hull = 2		# 1934
-		submarine_torpedoes = 2		# 1934
-	}	
-	# Originally "Oil Driven Ships" also had: adv./mod. destroyers, adv./mod. battlecruisers, 3 carrier invs, adv. subs.
-	link = {
-		v2_inv = advanced_cruisers 
-		lightcruiser_armament = 2	# 1934
-		lightcruiser_engine = 2		# 1934
-		lightcruiser_armour = 2		# 1934
-		lightcruiser_antiaircraft = 1	# 1918
-		heavycruiser_armament = 2	# 1934
-		heavycruiser_engine = 2		# 1934
-		heavycruiser_armour = 2		# 1934
-		heavycruiser_antiaircraft = 1	# 1918
+||Light Tank Armour 1936|
+||Light Tank Engine 1936|
+||Light Tank Reliability 1936|
+||Tank  Brigade 1936|
+||Tank Gun 1936|
+||Tank Armour 1936|
+||Tank Engine 1936|
+||Tank Reliability 1936|
+|Armoured  Cars|Armored Car Armour 1918|
+||armored_car_gun = 1		# 1918|
+|anti_aircraft_artillery|aa_barrell_ammo = 1		# 1918|
+||aa_carriage_sights = 1		# 1918|
+|improved_anti_aircraft_artillery |aa_barrell_ammo = 2		# 1936|
+||aa_carriage_sights = 2		# 1936|
+||light_artillery|art_barrell_ammo = 2		# 1932|
+||art_carriage_sights = 2		# 1932|
+|medium_artillery|art_barrell_ammo = 3		# 1934|
+||art_carriage_sights = 3		# 1934|
+|heavy_artillery|art_barrell_ammo = 4		# 1936|
+||art_carriage_sights = 4		# 1936|
+|military_directionism		# Army Science 1900||
+|army_political_lobbying||
+|army_military_political_decision_making ||
+|army_local_military_government ||
+|aeronautics			# Army Science 1914||
+|early_interwar_bombers |twin_engine_aircraft_design = 1	# 1918|
+||bomber_targerting_focus = 1	# 1918|
+|late_interwar_bombers|	basic_aeroengine = 1		# 1936|
+||basic_medium_fueltank = 1	# 1936|
+||basic_twin_engine_airframe = 1	# 1936|
+||bomber_targerting_focus = 2	# 1936|
+|early_interwar_fighters|single_engine_aircraft_design = 1 # 1918|
+|fighter_targerting_focus = 1	# 1918|
+|late_interwar_fighters |basic_aeroengine = 1		# 1936|
+||basic_small_fueltank = 1	# 1936|
+||basic_single_engine_airframe = 1 # 1936|
+|t_air_superiority|basic_aircraft_machinegun = 1	# 1936|
+||fighter_pilot_training = 1	# 1918|
+||interception_tactics = 1	# 1918|
+|flying_circus_doctrine |fighter_pilot_training = 1	# 1918|
+||fighter_targerting_focus = 2	# 1936|
+|force_substitution_doctrine|fighter_groundcrew_training = 1	# 1918|
+||fighter_ground_control = 1	# 1918|
+||basic_four_engine_airframe = 1	# 1936|
+|battlefield_destruction_doctrine|basic_bomb = 1			# 1936|
+||cas_pilot_training = 1		# 1918|
+||cas_groundcrew_training = 1	# 1918|
+||ground_attack_tactics = 1	# 1918|
+||forward_air_control = 1		# 1918|
+||battlefield_interdiction = 1	# 1918|
+|operational_destruction_doctrine |basic_bomb = 1			# 1936|
+||bomber_targerting_focus = 2	# 1936|
+||tac_pilot_training = 1		# 1918|
+||tac_groundcrew_training = 1	# 1918|
+||logistical_strike_tactics = 1	# 1918|
+||installation_strike_tactics = 1	# 1918|
+||airbase_strike_tactics = 1	# 1918|
+||tactical_air_command = 1	# 1918|
+|strategic_destruction_doctrine |basic_bomb = 1			# 1936|
+||basic_four_engine_airframe = 1	# 1936|
+||basic_strategic_bomber = 1	# 1937|
+||heavy_bomber_pilot_training = 1	# 1918|
+||heavy_bomber_groundcrew_training = 1 # 1918|
+||strategic_bombardment_tactics = 1 # 1918|
+||strategic_air_command = 1	# 1918|
+|army_nco_training		# Army Leadership 1900|operational_level_command_structure = 1 # 1918|
+|great_war_experience		# Army Leadership 1919|central_planning = 1		# 1918|
+||operational_level_command_structure = 2 # 1936|
+||engineer_brigade_activation = 1	# 1935|
+|high_sea_battle_fleet		# Navy Doctrine 1900|destroyer_technology = 1	# 1918|
+|offensive_attitude||
+|defensive_attitude||
+|modern_naval_doctrine		# Navy Doctrine 1919|sea_lane_defence = 1		# 1936|
+||fleet_auxiliary_carrier_doctrine = 1 # 1936|
+||fleet_auxiliary_submarine_doctrine = 1 # 1936|
+|decisive_firepower_doctrine||
+|naval_firepower_doctrine ||
+|steam_turbine_ships		# Ship Construction 1900|destroyer_technology = 1	# 1918|
+||destroyer_armament = 1		# 1918|
+||destroyer_engine = 1		# 1918|
+||lightcruiser_technology = 1	# 1918|
+||lightcruiser_armament = 1	# 1918|
+||lightcruiser_engine = 1		# 1918|
+||heavycruiser_technology = 1	# 1918|
+||heavycruiser_armament = 1	# 1918|
+||heavycruiser_engine = 1		# 1918|
+||submarine_technology = 1	# 1918|
+||submarine_antiaircraft = 1	# 1918|
+||submarine_engine = 1		# 1918|
+||submarine_hull = 1		# 1918|
+||submarine_torpedoes = 1		# 1918|
+|dreadnoughts|battlecruiser_technology = 1	# 1918|
+||battlecruiser_engine = 1	# 1918|
+||battlecruiser_armour = 1	# 1918|
+||battleship_technology = 1 	# 1918|
+||battleship_engine = 1		# 1918|
+||battleship_armour = 1		# 1918|
+||capitalship_armament = 1	# 1918|
+|oil_driven_ships		# Ship Construction 1919|destroyer_armament = 2		# 1934|
+||destroyer_antiaircraft = 1	# 1918|
+||destroyer_engine = 2		# 1934|
+||destroyer_armour = 2		# 1934|
+||cag_development = 1		# 1918|
+||escort_carrier_technology = 1	# 1918|
+||carrier_technology = 1		# 1918|
+||carrier_antiaircraft = 1	# 1918|
+||carrier_engine = 1		# 1918|
+||carrier_armour = 1		# 1918|
+||carrier_hanger = 1		# 1918|
+||submarine_technology = 2	# 1934|
+||submarine_antiaircraft = 2	# 1934|
+||submarine_engine = 2		# 1934|
+||submarine_hull = 2		# 1934|
+||submarine_torpedoes = 2		# 1934|
+|advanced_cruisers|lightcruiser_armament = 2	# 1934|
+||lightcruiser_engine = 2		# 1934|
+||lightcruiser_armour = 2		# 1934|
+||lightcruiser_antiaircraft = 1	# 1918|
+||heavycruiser_armament = 2	# 1934|
+||heavycruiser_engine = 2		# 1934|
+||heavycruiser_armour = 2		# 1934|
+||heavycruiser_antiaircraft = 1	# 1918|
 	}
 	link = {
 		v2_inv = modern_cruisers 
