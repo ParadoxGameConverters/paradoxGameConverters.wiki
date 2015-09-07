@@ -43,6 +43,7 @@ Country Conversion Topics
 
 Province Conversion Topics
 --------------------------
+[[Resources|Vic2 To HoI3: Resources]]
 [[Manpower|Vic2 To HoI3: Manpower]]  
 [[Leadership|Vic2 To HoI3: Leadership]]  
 [[IC|Vic2 To HoI3: IC]]  
