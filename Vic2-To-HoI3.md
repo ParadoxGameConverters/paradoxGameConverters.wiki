@@ -48,8 +48,12 @@ Province Conversion Topics
 [[Leadership|Vic2 To HoI3: Leadership]]  
 [[IC|Vic2 To HoI3: IC]]  
 [[Infrastructure|Vic2 To HoI3: Infrastructure]]  
-[[Victory Points|Vic2 To HoI3: VP]]  
+[[Naval Bases|Vic2 To HoI3: Naval Bases]]
 [[Forts|Vic2 To HoI3: Forts]]
+[[Coastal Forts|Vic2 To HoI3: Coastal Forts]]
+[[Air Base|Vic2 To HoI3: Air Base]]
+[[Victory Points|Vic2 To HoI3: VP]]  
+
 
 Military Conversion Topics
 --------------------------
