@@ -1,6 +1,6 @@
 Leadership is determined by the pops in Victoria 2. The overall formula used is
 
-clergymen/2 + officers + clerks + capitalists/2 + bureaucrats/4 + aristocrats/4
+    clergymen/2 + officers + clerks + capitalists/2 + bureaucrats/4 + aristocrats/4
 
 Where the size of the individual pops is affected by the literacy weight. For the value of the literacy weight, that proportion of a pop's size is proportional to its literacy. So for the default value of 0.1, a pop with no literacy would lose 10% of it's size for the leadership calculations.
 
