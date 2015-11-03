@@ -19,6 +19,7 @@ Conversion Details
 
 General Conversion Topics
 -------------------------
+[[Configuration Settings|Vic2 To HoI3: Configuration Settings]]
 [[Province Mapping|Vic2 To HoI3: Province Mapping]]  
 [[Victory Conditions|Vic2 To HoI3: Victory Conditions]]  
 [[Events|Vic2 To HoI3: Events]]  
