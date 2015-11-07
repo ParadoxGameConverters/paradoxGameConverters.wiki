@@ -2,23 +2,23 @@ The converter is designed to attempt to work with mods. Many things, such as add
 
 Automatically Work
 ------------------
-New Countries
-Changes to political parties
-RGO edits
+New Countries  
+Changes to political parties  
+RGO edits  
 
 Data Files Need Changing
 ------------------------
-Map changes
-New cultures
-New religions
-New factory types
+Map changes  
+New cultures  
+New religions  
+New factory types  
 
 Converter Would Need Updating
 -----------------------------
-New RGO types
-Tech changes
-Invention changes
-Pp changes
+New RGO types  
+Tech changes  
+Invention changes  
+Pop changes  
 
 ##Links
 [[Vic2 To Hoi3|Vic2 To Hoi3]]  
