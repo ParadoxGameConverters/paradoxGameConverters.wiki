@@ -58,8 +58,8 @@ Province Conversion Topics
 
 Military Conversion Topics
 --------------------------
-[[Default Templates|Vic2 To HoI3: Default Templates]]
-[[Unit Names|Vic2 To HoI3: Unit Names]]
+[[Default Templates|Vic2 To HoI3: Default Templates]]  
+[[Unit Names|Vic2 To HoI3: Unit Names]]  
 [[Ships|Vic2 To HoI3: Ships]]  
 
 
