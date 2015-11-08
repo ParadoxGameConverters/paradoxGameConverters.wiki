@@ -58,9 +58,11 @@ Province Conversion Topics
 
 Military Conversion Topics
 --------------------------
+[[Armies|Vic2 To HoI3: Armies]]
+[[Ships|Vic2 To HoI3: Ships]]  
+[[Leaders|Vic2 To HoI3: Leaders]]
 [[Default Templates|Vic2 To HoI3: Default Templates]]  
 [[Unit Names|Vic2 To HoI3: Unit Names]]  
-[[Ships|Vic2 To HoI3: Ships]]  
 
 
 Mods
