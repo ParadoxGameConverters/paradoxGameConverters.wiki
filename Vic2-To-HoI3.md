@@ -1,5 +1,7 @@
 This converter transfers a Vic2 game to HoI3. It creates an HoI3 mod, which can incorporate other HoI3 mods.
 
+It requires HoD for Vic2, and TFH for HoI3.
+
 Instructions
 ============
 N/A
