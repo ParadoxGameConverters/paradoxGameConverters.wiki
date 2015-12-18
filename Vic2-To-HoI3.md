@@ -4,7 +4,10 @@ It requires HoD for Vic2, and TFH for HoI3.
 
 Instructions
 ============
-N/A
+1. Run Frontend.exe
+2. Set all the options, making sure the directories are correct.
+3. Click Convert
+4. Start Hearts of Iron 3 and select the mod.
 
 
 FAQ
@@ -13,6 +16,16 @@ Q:  I got an error that mentions MSVCP120.dll. What do I do?
 A:  Go to the Visual Studio Redistributable page: http://www.microsoft.com/en-us/download/details.aspx?id=40784  
     Click Download and select vcredist_x86.exe.  
     Once it has downloaded, install it and run the converter again.
+
+Q: I loaded the mod in HoI3, but the map is the same as default HoI3. How do I really load the mod?
+A: Be careful where you're putting the mods. They seem to work best when put in the mod directory in the HoI3 install location,
+	and not the one in My Documents nor the one in the tfh directory in the install location.
+
+Q: I'm trying to convert a EU4 To Vic2 game and keep getting an error. What do I do?
+A: You need to include the Vic2 mod from the EU4 to Vic2 converter to properly convert these games.
+
+Q: How do I convert with Vic2 mods?
+A: You must manually convert, and will need to properly set the Vic2 mods setting, as described in [[Configuration Settings|Vic2 To HoI3: Configuration Settings]].  
 
 
 Conversion Details
@@ -30,7 +43,7 @@ General Conversion Topics
 
 Country Conversion Topics
 -------------------------
-[[Leaders and Politicians|Vic2 To HoI3: Leaders And Politicians]]  
+[[Ministers|Vic2 To HoI3: Leaders And Politicians]]  
 [[Governments|Vic2 To HoI3: Governments]]  
 [[Laws|Vic2 To HoI3: Laws]]  
 [[National Unity|Vic2 To HoI3: National Unity]]  
@@ -74,4 +87,4 @@ Mods
 
 ##Links
 [[Home]]  
-[Last linked post](https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-38#post-20187672)
+[Last linked post](https://forum.paradoxplaza.com/forum/index.php?threads/v2-to-hoi3-converter-mod.582798/page-42#post-20371213)
