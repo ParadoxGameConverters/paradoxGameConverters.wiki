@@ -404,56 +404,38 @@ Cultures are relevant two places in Victoria 2: as the primary or accepted cultu
 |noculture|noculture|
 
 
-##Added religions
-The following religions have been added to Victoria 2 to allow for better conversions. There are even new icons for these religions.  
+##Added cultures
+The following cultureshave been added to Victoria 2 to allow for better conversions.
 
-|New Religion|Notes|
+|New Culture|Notes|
 |----------|--------|
-|Cathar||
-|Fraticelli||
-|Waldensian||
-|Lollard||
-|catholic_heresy|Missing Localization|
-|protestant_heresy|Missing Localization|
-|Bogomilist||
-|monothelite|Missing Localization|
-|Iconoclast||
-|paulician|Missing Localization|
-|orthodox_heresy|Missing Localization|
-|Monophysite||
-|Nestorian||
-|messalian||Missing Localization|
-|Zikri||
-|Yazidi||
-|sunni_heresy|Missing Localization|
-|Hurufi||
-|Druze||
-|shiite_heresy|Missing Localization|
-|Ibadi||
-|kharijite|Missing Localization|
-|samaritan|Missing Localization|
-|karaite|Missing Localization|
-|jewish_heresy|Missing Localization|
-|Jain|No new icon|
-|Norse||
-|Tengri||
-|Baltic||
-|Finnish||
-|Aztec||
-|Slavic||
-|West African||
-|Zun||
-|Hellenic||
-|Incan||
-|Shamanism||
-|Totemism||
-|mayan|Missing Localization|
-|Nahuatl||
-|Inti||
-|Zoroastrian||
-|Manichean||
-|Mazdaki||
-|Zoroastrian Heresies||
+|German||
+|Frankish||
+|Suebi||
+|English||
+|Anglo Saxon||
+|Scottish||
+|Pictish||
+|Welsh||
+|Lombard||
+|All Italian||
+|Galician||
+|Visigothic||
+|Occitain||
+|Alan|||
+|Andalucian||
+|Bornean||
+|Siouan||
+|Iroquoian||
+|Sonoran||
+|Eskaleut||
+|Central Algonquian||
+|Na Dene||
+|Penutian||
+|Plains Algonquian||
+|Eastern Algonquian||
+|Muskogean||
+|Caddoan||
 
 
 
