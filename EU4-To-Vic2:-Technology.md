@@ -8,7 +8,8 @@ Commerce: Admin + Diplomacy
 Culture: Diplomacy  
 Industry: Military + Admin + Diplomacy  
 
-As well, achieving certain idea levels count as Vic2 tech levels before the normalization happens. Each level of the idea (as well as taking the idea group) increases the pre-normalized tech number by the specified value. This is defined in idea_effects.txt.
+As well, achieving certain idea levels count as Vic2 tech levels before the normalization happens. Each level of the idea (as well as taking the idea group) increases the pre-normalized tech number by the specified value. This is defined in idea_effects.txt.  
+
 |Idea Group|Tech Affected|Amount Affected|
 |---------|------|-----|
 |Offensive|Army|0.25|
