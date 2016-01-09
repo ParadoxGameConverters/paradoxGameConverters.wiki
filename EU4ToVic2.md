@@ -29,6 +29,7 @@ General Conversion Topics
 [[Culture Conversion|EU4 To Vic2: Culture]]  
 [[Start Date|EU4 To Vic2: Start Date]]  
 [[EU4 Random World|EU4 To Vic2: Random World]]  
+[[EU4 Random New World|EU4 To Vic2: Random New World]]  
 
 Country Conversion Topics
 -------------------------
