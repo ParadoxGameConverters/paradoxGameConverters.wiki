@@ -75,8 +75,6 @@ Military Conversion Topics
 --------------------------
 [[Units|Vic2 To HoI3: Units]]  
 [[Leaders|Vic2 To HoI3: Leaders]]  
-[[Default Templates|Vic2 To HoI3: Default Templates]]  
-[[Unit Names|Vic2 To HoI3: Unit Names]]  
 
 
 Mods
