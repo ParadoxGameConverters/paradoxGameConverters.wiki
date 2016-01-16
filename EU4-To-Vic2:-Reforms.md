@@ -67,49 +67,25 @@ Finally, this score is compared to various numbers to see which reform applies.
 |yes meeting|10|
 |no meeting||
 
+|Press Rights Option|Required Score|
+|-------------------|--------------|
+|free press|8|
+|censored press|-8|
+|state press||
 
-	if (press_rights >= 8)
-	{
-		fprintf(output, "press_rights=free_press\n");
-	}
-	else if (press_rights >= -8)
-	{
-		fprintf(output, "press_rights=censored_press\n");
-	}
-	else
-	{
-		fprintf(output, "press_rights=state_press\n");
-	}
+|Trade Unions Option|Required Score|
+|-------------------|--------------|
+|all trade unions|1|
+|non-socialist|0.01|
+|no trade unions||
 
-	if (trade_unions >= 1.0)
-	{
-		fprintf(output, "trade_unions=all_trade_unions\n");
-	}
-	else if (trade_unions >= 0.01)
-	{
-		fprintf(output, "trade_unions=non_socialist\n");
-	}
-	else
-	{
-		fprintf(output, "trade_unions=no_trade_unions\n");
-	}
+|Political Parties Options|Required Score|
+|-------------------------|--------------|
+|non-secret ballots|0|
+|gerrymandering|-0.66|
+|harassment|-0.75|
+|underground parties||
 
-	if (political_parties >= 0.0)
-	{
-		fprintf(output, "political_parties=non_secret_ballots\n");
-	}
-	else if (political_parties >= -0.66)
-	{
-		fprintf(output, "political_parties=gerrymandering\n");
-	}
-	else if (political_parties >= -0.75)
-	{
-		fprintf(output, "political_parties=harassment\n");
-	}
-	else
-	{
-		fprintf(output, "political_parties=underground_parties\n");
-	}
 
 ####Uncivilized Nation Reforms
 
