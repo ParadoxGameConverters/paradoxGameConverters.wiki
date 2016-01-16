@@ -22,9 +22,23 @@ So the voting franchise score is
 
 For trade unions, this score is then multiplied by a constant determined by the (Victoria 2) government type.
 
-Government type adds a third constant to this score (or sometimes does a few other things). Then it is compared to various numbers to see which reform applies.
+|Government Type|Constant|
+|---------------|--------|
+|absolute monarchy|0.0|
+|democracy|5.0|
+|presidential dictatorship|1.0|
+|hms government|2.0|
 
+Government type either adds a constant, multiplies by a constant, or sets the reform to a certain value.
 
+|Government Type|Slavery|Vote Franchise|UH Composition|Voting System|Public Meetings|Press Rights|Trade Unions|Political Parties|
+|---------------|-------|--------------|--------------|-------------|---------------|------------|------------|-----------------|
+|absolute monarchy"|+ 0|= -1|= 0|+ 1|+ 2.5|- 16|+ 0|+ 4|
+|democracy|+ 0|+ 0|- 5|- 1|= 20|* 10000000|- 0.26|+ 1.0|
+|presidential dictatorship|+ 0|= -1|= 0|- 2|+ 2.5|+ 2|* 10000000|+ 0.14|- 4.0|
+|hms government|+ 0|+ 0|+ 0|+ 1|= 20|+ 8|+ 0.14|+ 1.5|
+
+Then it is compared to various numbers to see which reform applies.
 
 ####Uncivilized Nation Reforms
 
