@@ -88,6 +88,15 @@ Finally, this score is compared to various numbers to see which reform applies.
 
 
 ####Uncivilized Nation Reforms
+Unicvilized nation reforms are based on the nation's tech group. Different tech groups give varying levels of reform progress, and this progress is placed into reforms. Reforms are selected based on the focus into either admin tech or military tech, and leftover reform progress is used wherever it can be. 
+
+|Tech Group|Reform Progress|
+|----------|---------------|
+|Sub-Saharan|20%|
+|Nomad|30%|
+|Chinese|36%|
+|Indian|40%|
+|Muslim|44%|
 
 ##Previous Discussions
 [1](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-15#post-16830022) [2](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-17#post-16896474)
