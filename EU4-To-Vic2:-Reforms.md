@@ -38,7 +38,78 @@ Government type either adds a constant, multiplies by a constant, or sets the re
 |presidential dictatorship|+ 0|= -1|= 0|- 2|+ 2.5|+ 2|* 10000000|+ 0.14|- 4.0|
 |hms government|+ 0|+ 0|+ 0|+ 1|= 20|+ 8|+ 0.14|+ 1.5|
 
-Then it is compared to various numbers to see which reform applies.
+Finally, this score is compared to various numbers to see which reform applies.
+
+|Vote Franchise Option|Required Score|
+|---------------------|--------------|
+|universal voting|20|
+|universal weighted voting|15|
+|wealth voting|10|
+|wealth weighted voting|5|	
+|landed voting|0|
+|none voting||
+
+|Upper House Option|Required Score|
+|------------------|--------------|
+|population equal weight|10|
+|state equal weight|5|
+|appointed|0|
+|party appointed||
+
+|Voting System Option|Required Score|
+|-------------|--------------|
+|proportional representation|10|
+|jefferson method|5|
+|first past the post|0|
+
+|Public Meetings Option|Required Score|
+|----------------------|--------------|
+|yes meeting|10|
+|no meeting||
+
+
+	if (press_rights >= 8)
+	{
+		fprintf(output, "press_rights=free_press\n");
+	}
+	else if (press_rights >= -8)
+	{
+		fprintf(output, "press_rights=censored_press\n");
+	}
+	else
+	{
+		fprintf(output, "press_rights=state_press\n");
+	}
+
+	if (trade_unions >= 1.0)
+	{
+		fprintf(output, "trade_unions=all_trade_unions\n");
+	}
+	else if (trade_unions >= 0.01)
+	{
+		fprintf(output, "trade_unions=non_socialist\n");
+	}
+	else
+	{
+		fprintf(output, "trade_unions=no_trade_unions\n");
+	}
+
+	if (political_parties >= 0.0)
+	{
+		fprintf(output, "political_parties=non_secret_ballots\n");
+	}
+	else if (political_parties >= -0.66)
+	{
+		fprintf(output, "political_parties=gerrymandering\n");
+	}
+	else if (political_parties >= -0.75)
+	{
+		fprintf(output, "political_parties=harassment\n");
+	}
+	else
+	{
+		fprintf(output, "political_parties=underground_parties\n");
+	}
 
 ####Uncivilized Nation Reforms
 
