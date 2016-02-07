@@ -1,4 +1,4 @@
-Diplomatic relations are determined based on the EU4 diplomatic relationships. The relationship values should be directly converted between games. However, https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-174#post-20501995
+Diplomatic relations are determined based on the EU4 diplomatic relationships. The relationship values should be directly converted between games. However, due to what seems to be a bug, all relationship values get set to zero.
 
 
 Alliances, personal unions, and guarantees carry straight over from EU4 to Vic2. However, personal unions do not have any effect in Vic2, and guarantees fo not seem to have any effect.
