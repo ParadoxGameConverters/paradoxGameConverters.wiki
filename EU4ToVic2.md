@@ -46,7 +46,6 @@ Country Conversion Topics
 [[Ruling Party|EU4 To Vic2: Ruling Party]]  
 [[Government|EU4 To Vic2: Government]]  
 [[Country Mappings|EU4 To Vic2: Country Mappings]]  
-[[Colonial Nations|EU4 To Vic2: Colonial Nations]]  
 [[Flags|EU4 To Vic2: Flags]]  
 [[Armies|EU4 To Vic2: Armies]]  
 [[Satellites|EU4 To Vic2: Satellites]]  
