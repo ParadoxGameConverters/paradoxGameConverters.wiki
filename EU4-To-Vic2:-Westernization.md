@@ -17,7 +17,7 @@ Civilization progress in Vic2 is based on the tech group a nation has in EU4. Di
 |new_world|0%|
 |andean|0%|
 
-For nations that are partially westernized, their military and administrative technology levels are compared to determine an admin or military focus. Their progress is then placed in reforms in order to most closely approximate their focus.
+For nations that are partially civilized, their military and administrative technology levels are compared to determine an admin or military focus. Their progress is then placed in reforms in order to most closely approximate their focus.
 
 ##Previous Discussions
 [1](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-15#post-16830022) [2](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-15#post-16830912) [3](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-28#post-17156733) [4](https://forum.paradoxplaza.com/forum/index.php?threads/the-eu4-to-v2-converter-project.707362/page-28#post-17173621)
