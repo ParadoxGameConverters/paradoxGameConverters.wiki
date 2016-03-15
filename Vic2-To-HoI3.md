@@ -56,6 +56,7 @@ Country Conversion Topics
 [[Threat (not converted)|Vic2 To HoI3: Threat]]  
 [[Tech AI (not converted)|Vic2 To HoI3: TechAI]]  
 [[Manpower pool (not converted)|Vic2 To HoI3: Manpower Pool]]  
+[[AI scripting|Vic2 To HoI3: AI Scripting]]  
 
 Province Conversion Topics
 --------------------------
