@@ -118,5 +118,5 @@ When properly set in the configurations file, this setting should look something
 
 
 ##Links
-[[EU4 To V2|EU4ToVic2]]  
+[[Vic2 To HoI3|Vic2ToHoI3]]  
 [[Home]]
