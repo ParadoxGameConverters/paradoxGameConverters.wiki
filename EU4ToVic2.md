@@ -48,7 +48,6 @@ Country Conversion Topics
 [[Country Mappings|EU4 To Vic2: Country Mappings]]  
 [[Flags|EU4 To Vic2: Flags]]  
 [[Armies|EU4 To Vic2: Armies]]  
-[[Satellites|EU4 To Vic2: Satellites]]  
 [[Spheres|EU4 To Vic2: Spheres]]  
 [[Parties|EU4 To Vic2: Political Parties]]  
 
