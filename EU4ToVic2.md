@@ -48,8 +48,7 @@ Country Conversion Topics
 [[Country Mappings|EU4 To Vic2: Country Mappings]]  
 [[Flags|EU4 To Vic2: Flags]]  
 [[Armies|EU4 To Vic2: Armies]]  
-[[Spheres|EU4 To Vic2: Spheres]]  
-[[Parties|EU4 To Vic2: Political Parties]]  
+[[Political Parties|EU4 To Vic2: Political Parties]]  
 
 Province Conversion Topics
 --------------------------
