@@ -55,7 +55,6 @@ Province Conversion Topics
 [[Cores|EU4 To Vic2: Cores]]  
 [[Factory Conversion|EU4 To Vic2: Factories]]  
 [[Railroads|EU4 To Vic2: Railroads]]  
-[[Keep custom province names|EU4 To Vic2: Custom Province Names]]  
 [[Shipyards|EU4 To Vic2: Shipyards]]  
 [[Colonies, Expeditions, and (V2) Protectorates|EU4 To Vic2: Colonies]]  
 [[Resettable Provinces|EU4 To Vic2: Reset Provinces]]  
