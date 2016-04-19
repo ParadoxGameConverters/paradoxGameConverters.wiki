@@ -10,14 +10,12 @@ Data Files Need Changing
 ------------------------
 Map changes  
 New cultures  
-New religions  
-New factory types  
+New units  
+Invention changes  
 
 Converter Would Need Updating
 -----------------------------
-New RGO types  
 Tech changes  
-Invention changes  
 Pop changes  
 
 ##Links
