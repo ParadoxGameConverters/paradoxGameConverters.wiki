@@ -1,5 +1,7 @@
 For the most part, governments map straightforwardly between Victoria 2 and Hearts of Iron 3. Democracy is an exception which will be addressed separately. These rules are defined in governmentMapping.txt, and can easily be extended or modified.
 
+Note that the following is only true up to converter version 1.0. Converter version 1.1 implemented a new set of rules.
+
 Government Mappings
 -------------------
 Vic2 Government|HoI3 Government|Restrictions
