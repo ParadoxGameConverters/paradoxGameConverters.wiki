@@ -6,7 +6,6 @@ Conversion Details
 
 General Conversion Topics
 -------------------------
-[[Configuration Options|EU4 To Vic2: Options]]  
 [[Religion Conversion|EU4 To Vic2: Religion]]  
 [[Culture Conversion|EU4 To Vic2: Culture]]  
 [[Start Date|EU4 To Vic2: Start Date]]  
