@@ -4,14 +4,6 @@ This wiki is being migrated here: http://www.eu4wiki.com/Europa_Universalis_IV_t
 Conversion Details
 ==================
 
-General Conversion Topics
--------------------------
-[[Religion Conversion|EU4 To Vic2: Religion]]  
-[[Culture Conversion|EU4 To Vic2: Culture]]  
-[[Start Date|EU4 To Vic2: Start Date]]  
-[[EU4 Random World|EU4 To Vic2: Random World]]  
-[[EU4 Random New World|EU4 To Vic2: Random New World]]  
-
 Country Conversion Topics
 -------------------------
 [[Country History Conversion|EU4 To Vic2: Country History]]  
