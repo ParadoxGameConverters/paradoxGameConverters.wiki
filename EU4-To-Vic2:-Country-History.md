@@ -1,11 +1,5 @@
 There are a number of items set in the country history files. Some are discussed elsewhere, but the simple one are described here.
 
-######Primary culture
-Mapped directly, using the rules described on the [[culture conversion|EU4 To Vic2: Culture]] wiki page.
-
-######Additional cultures
-Mapped directly, using the rules described on the [[culture conversion|EU4 To Vic2: Culture]] wiki page. If any vassals are absorbed, all of their accepted cultures and their primary culture will become accepted culture of the nation that absorbed them.
-
 ######Religion
 Mapped directly, using the rules described on the [[religion conversion|EU4 To Vic2: Religion]] wiki page.
 
