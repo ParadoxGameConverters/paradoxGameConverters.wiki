@@ -1,8 +1,5 @@
 There are a number of items set in the country history files. Some are discussed elsewhere, but the simple one are described here.
 
-######Religion
-Mapped directly, using the rules described on the [[religion conversion|EU4 To Vic2: Religion]] wiki page.
-
 ######Plurality
 Simply set to zero.
 
