@@ -1,8 +1,5 @@
 There are a number of items set in the country history files. Some are discussed elsewhere, but the simple one are described here.
 
-######Plurality
-Simply set to zero.
-
 ######Prestige
 Prestige comes from the score in EU4. The nation with the highest score gets 100 prestige, and all other nations get an amount of prestige proportional to that according to their scores.
 
