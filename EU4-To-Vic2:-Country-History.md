@@ -1,10 +1,5 @@
 There are a number of items set in the country history files. Some are discussed elsewhere, but the simple one are described here.
 
-######Capital
-Capitals are directly converted from the EU4 capital location. If the converted capital somehow does not correspond with a province owned by the country in Vic2, Vic2 will automatically make the lowest-numbered province a capital.
-
-As well, there are reports of capitals ending up in strange locations. If you observe this, please report it. If you are able to adjust the province mappings to keep this from happening, please provide those.
-
 ######Primary culture
 Mapped directly, using the rules described on the [[culture conversion|EU4 To Vic2: Culture]] wiki page.
 
