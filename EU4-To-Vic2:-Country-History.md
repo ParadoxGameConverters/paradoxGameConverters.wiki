@@ -1,10 +1,5 @@
 There are a number of items set in the country history files. Some are discussed elsewhere, but the simple one are described here.
 
-######Prestige
-Prestige comes from the score in EU4. The nation with the highest score gets 100 prestige, and all other nations get an amount of prestige proportional to that according to their scores.
-
-Victoria 2 automatically assigns prestige for the prestige inventions unlocked at the start of the game.
-
 ######Consciousness
 Consciousness is set to zero at the point of conversion.
 
