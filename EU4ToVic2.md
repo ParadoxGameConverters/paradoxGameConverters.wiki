@@ -6,7 +6,6 @@ Conversion Details
 
 Country Conversion Topics
 -------------------------
-[[Technology|EU4 To Vic2: Technology]]  
 [[Literacy|EU4 To Vic2: Literacy]]  
 [[National Values|EU4 To Vic2: National Values]]  
 [[Reforms|EU4 To Vic2: Reforms]]  
