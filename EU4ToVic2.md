@@ -6,7 +6,6 @@ Conversion Details
 
 Country Conversion Topics
 -------------------------
-[[Reforms|EU4 To Vic2: Reforms]]  
 [[Slavery Allowed/Disallowed|EU4 To Vic2: Slavery]]  
 [[Upper house|EU4 To Vic2: Upper House]]   
 [[Diplomacy|EU4 To Vic2: Diplomacy]]  
